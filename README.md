@@ -4,7 +4,7 @@
 
 O **OpenNavdata Distributor** atualiza dados de navegação do Brasil para o X-Plane e aviões compatíveis com o formato GNS430 (Por enquanto). Com uma única base local, você pode atualizar várias instalações do simulador.
 
-# Informações Importantes
+## Informações Importantes
 
 **Somente para simulação de voo. Não use para navegação real.**
 **Faça um backup do seu ciclo de navegação atual antes de utilizar o OpenNavdata.**
