@@ -1,0 +1,17 @@
+.ais*
+__pycache__/
+config.json
+.venv/
+*.ond
+cartas/
+.pdf-tools/
+actual_cycle/
+*.log
+*.sqlite
+*.zip
+*.pdf
+*.pyc
+.env
+OpenNavdata Acquisition/cartas.json
+OpenNavdata Acquisition/cartas-resposta.xml
+OpenNavdata Acquisition/tmp*/
