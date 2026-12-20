@@ -15,3 +15,7 @@ actual_cycle/
 OpenNavdata Acquisition/cartas.json
 OpenNavdata Acquisition/cartas-resposta.xml
 OpenNavdata Acquisition/tmp*/
+!/OpenNavdata Acquisition/actual_cycle/
+/OpenNavdata Acquisition/actual_cycle/*
+!/OpenNavdata Acquisition/actual_cycle/actual.ond
+!/OpenNavdata Acquisition/actual_cycle/ond.log

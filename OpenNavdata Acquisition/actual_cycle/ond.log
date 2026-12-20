@@ -1,0 +1,777 @@
+﻿OpenNavdata Acquisition | actual.ond | AIRAC 2612
+Vigência UTC: 2026-11-26 a 2026-12-23
+
+INVENTÁRIO AIXM | totais da publicação antes dos filtros de cada exportador
+Registros: 49452 de 55 tipos
+Aeródromos (AD): 4474 | Mistos (AH): 6 | Helipontos (HP): 1632
+Pistas e áreas de pouso: 6152 | Direções: 4626
+Fixos: 8228 | Rotas: 264 | Trechos: 3979
+Sistemas de auxílio: 458 | VOR: 76 | NDB: 23 | DME: 173
+Localizadores: 51 | Glidepaths: 50
+
+CARTAS E PROCEDIMENTOS | SID, STAR e IAC
+Cartas: 1306 | Com tabcode: 1181 | Sem tabcode: 125
+Aeródromos com tabelas: 178
+PDFs com pernas: 1180 | Páginas lidas: 2523
+Blocos de procedimentos: 1591 | Títulos distintos por aeródromo: 1578
+Pernas extraídas: 14383
+Uma carta pode conter vários procedimentos. Títulos e blocos são extrações experimentais.
+SID: 359 tabelas | 125 sem tabcode | 701 blocos | 700 títulos distintos
+STAR: 130 tabelas | 0 sem tabcode | 194 blocos | 194 títulos distintos
+IAC: 692 tabelas | 0 sem tabcode | 696 blocos | 684 títulos distintos
+
+DISCREPÂNCIAS | confronto dos identificadores com DesignatedPoint, VOR e NDB
+Inclui pontos fictícios e cabeceiras. Uma divergência não comprova erro da carta.
+
+SID sem tabcode: 125 | 124 aeródromos afetados
+SBAC, SBAE, SBAF, SBAN, SBAR, SBAT, SBAX, SBBE, SBBG, SBBH, SBBI, SBBQ, SBBR, SBBU, SBBV, SBBW, SBCA, SBCB, SBCC, SBCF, SBCG, SBCH, SBCJ, SBCN, SBCO, SBCP, SBCR, SBCT, SBCX, SBCY, SBCZ, SBDB, SBDO, SBEG, SBES, SBFI, SBFL, SBFN, SBFZ, SBGL, SBGO, SBGR, SBGV, SBGW, SBHT, SBIH, SBIP, SBIZ, SBJA, SBJE, SBJH, SBJI, SBJP, SBJU, SBJV, SBKG, SBKP, SBLO, SBLS, SBMA, SBME, SBMG, SBMK, SBML, SBMN, SBMO, SBMQ, SBMS, SBNF, SBNM, SBNT, SBOI, SBPA, SBPF, SBPG, SBPJ, SBPK, SBPL, SBPO, SBPP, SBPS, SBPV, SBRB, SBRD, SBRF, SBRJ, SBRP, SBSC, SBSG, SBSI, SBSJ, SBSL, SBSM, SBSN, SBSO, SBSP, SBSR, SBSV, SBTA, SBTB, SBTC, SBTD, SBTE, SBTF, SBTS, SBTT, SBTU, SBUA, SBUG, SBUL, SBUR, SBVC, SBVG, SBVH, SBVT, SBYS, SBZM, SNDV, SNGI, SSGG, SSKW, SSUM, SSVL, SWGN
+SBAC | Aeroporto Regional de Canoa Quebrada Dragão do Mar | SID | OMNI RWY 09/27 | fd01053d-a8fd-4c06-bc7da36dbe0b1e1d
+SBAE | Bauru - Arealva | SID | OMNI RWY 17/35 | 8e9a6220-ec4a-4124-a82025ab50139f60
+SBAF | Campo Délio Jardim de Mattos | SID | OMNI RWY 08 | 67f8a3ba-64cb-4eb2-9697feb1ec0a42e9
+SBAN | Campo Marechal Márcio de Souza e Mello | SID | OMNI RWY 06L/24R | 45e62d10-f6d8-4363-9c11ad1fce8a1a84
+SBAR | Santa Maria | SID | OMNI RWY 12/30 | dc15f183-1155-48a4-8fe84fdc789ab03d
+SBAT | Piloto Osvaldo Marques Dias | SID | OMNI RWY 04/22 | 6fbc6d72-e952-47f2-8aaece97d2a3e18b
+SBAX | Romeu Zema | SID | OMNI RWY 16/34 | 1d09bee7-e515-452c-932b83364e6f5b22
+SBBE | Val de Cans - Júlio Cezar Ribeiro | SID | OMNI RWY 03/21 07/25 | 1f6da87a-1ca6-4aaa-806fb2ef17832135
+SBBG | Comandante Gustavo Kraemer | SID | OMNI RWY 06/24 | 259781e1-f5ca-4ac8-bce49b9bcee43d75
+SBBH | Pampulha - Carlos Drummond de Andrade | SID | OMNI RWY 13/31 | 0353f09e-0466-4d84-85029ef00e1ee6af
+SBBI | Bacacheri | SID | OMNI RWY 18/36 | b2652d23-2db8-4688-973b6f8cfd6aa5a5
+SBBQ | Major Brigadeiro Doorgal Borges | SID | OMNI RWY 18/36 | 327ba86c-ed93-4451-b1d6b33f95881141
+SBBR | Presidente Juscelino Kubitschek | SID | OMNI RWY 11L/11R / 29L/29R | a44b2076-b234-4abd-a463818aff99ccfa
+SBBU | Bauru | SID | OMNI RWY 14/32 | 02eee63c-676d-4920-ae14006b749aa7eb
+SBBV | Atlas Brasil Cantanhede | SID | OMNI RWY 08/26 | 814d5b10-1ccf-40a8-90d1af1a0b174ada
+SBBW | Barra do Garças | SID | OMNI RWY 07/25 | f18aacd9-2fce-45a6-81a85b7ee796662c
+SBCA | Regional do Oeste - Cel Adalberto Mendes da Silva | SID | OMNI RWY 15/33 | 26417623-6016-437c-a8d8d579acfc8095
+SBCB | Cabo Frio | SID | OMNI RWY 10/28 | 96a4a418-e7b3-4c28-af4cc5c3a57c1a2f
+SBCC | Campo de Provas Brigadeiro Veloso (CPBV) | SID | OMNI RWY 12/30 | 74f25e83-4250-42ac-a5f3ac3891253e9b
+SBCF | Tancredo Neves | SID | OMNI RWY 16/34 | 0bcb76a1-0672-4ecc-8f02d095a294e097
+SBCG | Campo Grande - Ueze Elias Zahran | SID | OMNI RWY 06/24 | 923c61a0-27d6-489f-98bc00a4a84756f3
+SBCH | Serafin Enoss Bertaso | SID | OMNI RWY 12/30 | 1dea971e-8286-430b-b89fb846a518e553
+SBCJ | Carajás | SID | OMNI RWY 10/28 | 493d8b41-1416-470d-88be6dba0337e1a8
+SBCN | Nelson Rodrigues Guimarães | SID | OMNI RWY 09/27 | 2c9da5f6-588a-4c17-bf34f40847e56e80
+SBCO | Campo Nossa Senhora de Fátima | SID | OMNI RWY 13/31 | 3162eaa1-8b52-4326-bba91a5208b93478
+SBCP | Bartolomeu Lisandro | SID | OMNI RWY 07/25 | af8ed03d-ecac-4536-a5651a04d6a48e8a
+SBCR | Corumbá | SID | OMNI RWY 09/27 | 06017d38-b40a-4021-be8f89f0f353c3d3
+SBCT | Afonso Pena | SID | OMNI RWY 11/29 15/33 | 2277f7de-4a57-4dff-911876fcccfce70f
+SBCX | Hugo Cantergiani | SID | OMNI RWY 15/33 | aff79091-2b9c-42cf-83a480162a4f0b97
+SBCY | Marechal Rondon | SID | OMNI RWY 17/35 | 8613f796-5823-4f84-8ace4ea4b738648b
+SBCZ | Cruzeiro do Sul | SID | OMNI RWY 10/28 | 9f75cc10-edd0-4d5d-83a758943f8f45dc
+SBDB | Bonito | SID | OMNI RWY 18 / 36 | 4242514e-ad70-45f8-96344ff9a5d62568
+SBDO | Dourados | SID | OMNI RWY 06/24 | 43346679-6e96-4b38-b9bcdcbb04455f3e
+SBEG | Eduardo Gomes | SID | OMNI RWY 11/29 | bc50692f-b493-4851-8ec22211f492478c
+SBES | Tenente Jorge Henrique Möller | SID | OMNI RWY 07/25 | e3339e21-9325-4509-af2fcf5319f65610
+SBFI | Cataratas | SID | OMNI RWY 15/33 | 7f562187-3aa3-4468-8fb96489b74a6eb8
+SBFL | Hercílio Luz | SID | OMNI RWY 14/32 | 97f98b4e-4112-4882-9a9736dc66bc7103
+SBFN | Fernando de Noronha | SID | OMNI RWY 12/30 | 382dc3e2-d8d8-4bac-8b8decfba6486f17
+SBFZ | Pinto Martins | SID | OMNI RWY 13/31 | 994f5aeb-d60e-4ea2-8aae9c09638d0f4c
+SBGL | Galeão - Antônio Carlos Jobim | SID | OMNI RWY 10/15/28/33 | da10bb83-fa36-4597-b8b95ee46f0aecb7
+SBGO | Santa Genoveva | SID | OMNI RWY 14/32 | 43e1ec4b-23c9-42fb-807c36153bc54b88
+SBGR | Guarulhos - Governador André Franco Montoro | SID | OMNI 10L/10R 28L/28R | af881d39-0adf-444d-8f160d36558b56df
+SBGV | Coronel Altino Machado | SID | OMNI RWY 07/25 | 1cc00e7b-0d35-4a1e-8563b0b9c104c103
+SBGW | Campo Edu Chaves | SID | OMNI RWY 02/20 | 0307c7ec-cc83-43b8-82c91e93f56eec7f
+SBHT | Altamira | SID | OMNI RWY 07/25 | 4057f028-472f-444f-9f883eff96daf60c
+SBIH | Itaituba | SID | OMNI RWY 06/24 | b51e613b-be65-481e-81d5f72a40f6959e
+SBIP | Usiminas | SID | OMNI RWY 05/23 | fd0b0d3e-3319-4d08-b0649cef46ec8580
+SBIZ | Prefeito Renato Moreira | SID | OMNI RWY 07/25 | 100a070e-f56e-4b3e-9810f882db13fd4c
+SBJA | Regional Sul | SID | OMNI RWY 05/23 | baaabc27-9cec-4e9f-ac7cd02a53b678ee
+SBJE | Comandante Ariston Pessoa | SID | OMNI RWY 08/26 | 9c3c571a-5647-4936-86e9e27c9ecee69f
+SBJH | São Paulo Catarina Aeroporto Executivo | SID | OMNI RWY 12/30 | 073f812f-3ac0-46f0-ab0cbcd1c2e8278e
+SBJI | Ji-Parana | SID | OMNI RWY 03/21 | 1adc80d9-0860-4bd8-827e19f14256510c
+SBJP | Presidente Castro Pinto | SID | OMNI RWY 16/34 | 26d5d5c8-1170-4231-9a673ac5fdbd8627
+SBJU | Orlando Bezerra de Menezes | SID | OMNI RWY 13/31 | 5a5a68ae-3cd2-45fc-9b9cd467beec2c23
+SBJV | Lauro Carneiro de Loyola | SID | OMNI RWY 15/33 | ebee0657-0d02-4aac-86a1e95d42c96e90
+SBKG | Presidente João Suassuna | SID | OMNI RWY 15/33 | 08021333-520e-471d-a491d96ae0979420
+SBKP | Viracopos | SID | OMNI RWY 15/33 | f6f7c032-87b5-4c73-8f599f832682fc5c
+SBLO | Governador José Richa | SID | OMNI RWY 13/31  | 7a80f23a-84ce-442a-a9e762936996a090
+SBLS | Lagoa Santa | SID | OMNI RWY 13/31 | 97a56818-7e11-435b-9fd1b284f49e812c
+SBMA | João Correa da Rocha | SID | OMNI RWY 07/25 | d61e0b00-39f5-41d9-a2fb91a8b40dc740
+SBME | Macaé/Rio de Janeiro - Joaquim de Azevedo Mancebo | SID | OMNI RWY 05/23 | 724b6dc9-1395-444e-b31c6f58bb3ad8dd
+SBME | Macaé/Rio de Janeiro - Joaquim de Azevedo Mancebo | SID | OMNI RWY 06/24 | ff01b331-a710-458e-bf58af0ce38a4a0a
+SBMG | Silvio Name Junior | SID | OMNI RWY 10/28 | ffb284b2-56e5-4a9b-b2c8e15028c4f342
+SBMK | Mario Ribeiro | SID | OMNI RWY 12/30 | 40eb7af8-2dbc-4405-b46a642fbef7fcca
+SBML | Frank Miloye Milenkovich | SID | OMNI RWY 03/21 | 0892ecd5-dac9-44ef-9f7555164a08d93d
+SBMN | Campo Ponta Pelada | SID | OMNI 1A RWY 09/27 | 37f10f2a-9431-4ab5-9c78152dfc3c55b9
+SBMO | Zumbi dos Palmares | SID | OMNI RWY 12/30 | 983228d1-4178-45a4-8e8090afd823a631
+SBMQ | Alberto Alcolumbre | SID |  OMNI RWY 08/26 | a1559932-37ad-4f3d-90134177c5fa3880
+SBMS | Dix-Sept Rosado | SID | OMNI RWY 05/23 | ffea30fd-1237-4df3-8c100d80917e78b5
+SBNF | Ministro Victor Konder | SID | OMNI RWY 08/26 | 98cdcdc1-6c1c-49ca-b8ea8062fd0a80dd
+SBNM | Santo Angelo | SID | OMNI RWY 12/30 | a82d54d6-03c2-46fa-b6749c0038932f92
+SBNT | Campo Augusto Severo | SID | OMNI RWY 12/16L/16R/30/34L/34R | 0b684cde-e5b5-47c3-ba0589d7d9996c74
+SBOI | Oiapoque | SID | OMNI 03/21 | 663b7140-6cae-45e2-aeefa3abef41263b
+SBPA | Salgado Filho | SID | OMNI RWY 11/29 | 34bf4b99-12e8-44a8-957ee345f5ae3e5f
+SBPF | Lauro Kurtz | SID | OMNI RWY 09/27 | 69c08aca-13e0-442b-974335ed19b7d1bf
+SBPG | Comandante Antônio Amilton Beraldo | SID | OMNI RWY 26 | b06b745b-84d6-4d03-9d4ad0b60a6ab03d
+SBPJ | Brigadeiro Lysias Rodrigues | SID | OMNI RWY 14/32 | ee20a6a7-be73-43e4-b32d83a3d3d2aafc
+SBPK | João Simões Lopes Neto | SID | OMNI RWY 07/25 | 386a48c2-8fc2-45bb-bd8c59f68bf36697
+SBPL | Senador Nilo Coelho | SID | OMNI RWY 13/31 | add08279-561d-4048-88edd5ec83960a5f
+SBPO | Regional de Pato Branco - Professor Juvenal Loureiro Cardoso | SID | OMNI RWY 07/25 | d77c57b8-6faf-428e-92f8fd9705786220
+SBPP | Ponta Porã | SID | OMNI RWY 04/22 | c8a56653-5c2a-4d6a-b6ac32bfd921c308
+SBPS | Porto Seguro | SID | OMNI RWY 10/28 | c378251f-279c-4b22-8d281dd891db480b
+SBPV | Governador Jorge Teixeira de Oliveira | SID | OMNI RWY 01/19 | 9f27c7dd-cf6f-4e42-b8bf32ba28607de9
+SBRB | Plácido de Castro | SID | OMNI RWY 07/25 | 7ee657dc-359a-473a-aff5bf8036acc952
+SBRD | Rondonópolis - Maestro Marinho Franco | SID | OMNI RWY 02/20 | 297e3ad6-c1db-4233-94c7b5dc2b7e793d
+SBRF | Guararapes - Gilberto Freyre | SID | OMNI RWY 18/36 | 43d1e46a-6534-4863-a82d5616a00967b6
+SBRJ | Santos Dumont | SID | OMNI RWY 02R | 82a8475e-bec6-4c3b-8d7a634808eac8fe
+SBRP | Leite Lopes | SID | OMNI RWY 18/36 | b15746dd-ac24-4a58-b7ae6b579ea23a82
+SBSC | Campo Nero Moura | SID | OMNI RWY 05/23 | fee86243-9fe6-403a-a835bc832bc51adc
+SBSG | São Gonçalo do Amarante - Governador Aluizio Alves | SID | OMNI RWY 12/30 | 1fa45c70-bad9-47bf-8431309592fa6217
+SBSI | Presidente João Batista Figueiredo | SID | OMNI RWY 03/21 | 933ca892-eeda-48b4-a4c516df95b0a811
+SBSJ | Professor Urbano Ernesto Stumpf | SID | OMNI RWY 16/34 | 8c01306a-a1f3-44ae-a091333a766fa881
+SBSL | Marechal Cunha Machado | SID | OMNI RWY 06/24 | 7748ba9f-f82d-4ff8-b3f93578adee0d2c
+SBSM | Santa Maria | SID | OMNI RWY 11/29/20 | 04c2eddc-ec52-422f-a6e789ab011f1b2d
+SBSN | Maestro Wilson Fonseca | SID | OMNI RWY 10/28 | 84b541de-1419-4d13-8be572c25308d821
+SBSO | Regional de Sorriso - Adolino Bedin | SID | OMNI RWY 05 23 | 076a4cd1-f385-4fb4-81ae61b20f77507c
+SBSP | Congonhas - Deputado Freitas Nobre | SID | OMNI RWY 17L / 17R 35L / 35R | d8fbf581-f6ba-4a56-a764ef66a2e60c8b
+SBSR | Professor Eribelto Manoel Reino | SID | OMNI RWY 07/25 | 415005a5-cc9c-4b17-b64461a4429997c2
+SBSV | Deputado Luís Eduardo Magalhães | SID | OMNI RWY 10/28 | a827eeb1-0c12-4e75-b467fd2da477c3b3
+SBTA | Base de Aviação de Taubaté | SID | OMNI RWY 08/26 | 593e6ebc-602e-4c13-9485cdd4c625c519
+SBTB | Trombetas | SID | OMNI RWY 09/27 | 6fe5bb28-0a82-4750-b1f05e46e1df35b5
+SBTC | Comandatuba | SID | OMNI RWY 02/20 | 05add281-2070-4b3e-8c1e63f3acf360b8
+SBTD | Luis Dal Canalle Filho | SID | OMNI RWY 02/20 | 176632f6-e9d5-434f-8a13158094915f33
+SBTE | Senador Petrônio Portella | SID | OMNI RWY 02/20 | 774f74b2-d812-4498-8f30576d692c7ca5
+SBTF | Prefeito Orlando Marinho | SID | OMNI RWY 15/33 | 19afda42-fe3d-45fb-bc315b8b7da3dd1b
+SBTS | Tirios | SID | OMNI RWY 10/28  | 9731725c-b034-4328-9d3fc99eb940bcb1
+SBTT | Tabatinga | SID | OMNI RWY 12/30 | 7be540a9-b35c-4603-94366a6cc4b9ee2f
+SBTU | Tucuruí | SID | OMNI RWY 02/20 | 76c2b93c-52e4-413f-bca5b9cf4de371d9
+SBUA | São Gabriel da Cachoeira | SID | OMNI RWY 05/23 | be4d7966-d306-4413-b94ccfa0b8e919f5
+SBUG | Rubem Berta | SID | OMNI RWY 10/28 | 2c3897f7-d3f6-4dcc-9a6a0eda43df9ace
+SBUL | Tenente Coronel Aviador César Bombonato | SID | OMNI RWY 04/22 | 1932356d-8c1d-45d9-927c90e4fac3c4d6
+SBUR | Mario de Almeida Franco | SID | OMNI RWY 17/35 | 39b6a6ce-3a18-4e2b-81b208dd5a217d21
+SBVC | Glauber de Andrade Rocha | SID | OMNI RWY 15/33 | ef71e761-3163-4b2a-91cf51d3498ca03a
+SBVG | Major Brigadeiro Trompowsky | SID | OMNI RWY 04/22 | 47b36941-c198-40b3-b10593342e94e6ad
+SBVH | Vilhena | SID | OMNI RWY 03/21 | 595dad40-1c60-49e1-9e8f2be79d865f8f
+SBVT | Eurico de Aguiar Salles | SID | OMNI RWY 06/20/24 | 7248aead-12dc-4a4b-b687a330e986714d
+SBYS | Campo Fontenelle | SID | OMNI RWY 02C/20C | bd62e6e3-120c-482e-9225f83ace7995aa
+SBZM | Presidente Itamar Franco | SID | OMNI RWY 08/26 | f15544ef-07d0-427c-bf17534dc01c7fa0
+SNDV | Brigadeiro Antônio Cabral | SID | OMNI RWY 17/35 | 639c3c75-9db0-4500-94074d73977b8660
+SNGI | Isaac Moura Rocha | SID | OMNI RWY 14/32 | 1b79fbc5-f0f3-4314-b3b20c865044b68e
+SSGG | Aeroporto Regional de Guarapuava - Tancredo Thomás de Faria | SID | OMNI RWY 08/26 | 53067f44-3a9d-4fd1-b1586571a3ac634f
+SSKW | Cacoal | SID | OMNI RWY 17/35 | d3b2883a-9478-4c41-a87f4c81fa8188be
+SSUM | Orlando de Carvalho | SID | OMNI RWY 04/22 | 3181ded4-aac8-41bd-9698a7bd51f86df1
+SSVL | Telêmaco Borba | SID | OMNI RWY 02/20 | b740c579-9394-429c-a3c9d927602d129c
+SWGN | Araguaína | SID | OMNI RWY 09/27 | b6206afa-9507-49bb-b6ee3d41a21aa9d1
+
+Extração parcial: 1 | 1 aeródromos afetados
+SBRF
+SBRF | Guararapes - Gilberto Freyre | SID | RNAV GELUD 2A -PUMPU 1A RWY 36 | RF00I
+
+Identificador ambíguo: 9 | 4 aeródromos afetados
+SBCY, SBJD, SBMN, SBNT
+SBCY | Marechal Rondon | SID | RNAV ATAVA 1A - TIPLA 1A RWY 35 | CY00I | pág. 1 | SID RNAV ATAVA 1A RWY35 | seq 50 | TF | CY004
+SBCY | Marechal Rondon | SID | RNAV ATAVA 1A - TIPLA 1A RWY 35 | CY00I | pág. 1 | SID RNAV ATAVA 1A RWY35 | seq 50 | TF | CY006
+SBJD | Comandante Rolim Adolfo Amaro | SID | RNAV BOLAS 1A RWY 18 | JD00B | pág. 1 | SID RNAV BOLAS 1A RWY 18 | seq 50 | TF | JD056
+SBJD | Comandante Rolim Adolfo Amaro | SID | RNAV OCASO 1A RWY 36 | JD00E | pág. 1 | SID RNAV OCASO 1A RWY 36 | seq 40 | TF | JD056
+SBMN | Campo Ponta Pelada | IAC | ILS W OR LOC W RWY 09 | MN02E | pág. 1 | IAC ILS W or LOC W RWY 09 | seq 20 | CF | MN031
+SBMN | Campo Ponta Pelada | IAC | ILS W OR LOC W RWY 09 | MN02E | pág. 1 | IAC ILS W or LOC W RWY 09 | seq 30 | HM | MN031
+SBNT | Campo Augusto Severo | IAC | ILS X OR LOC X RWY 16L | NT00I | pág. 1 | IAC ILS X or LOC X RWY 16L | seq 30 | CF | RW16L
+SBNT | Campo Augusto Severo | IAC | ILS Y RWY 16L | NT00J | pág. 1 | IAC ILS Y RWY 16L | seq 30 | CF | RW16L
+SBNT | Campo Augusto Severo | IAC | RNP RWY 16L | NT00Q | pág. 1 | IAC RNP RWY 16L | seq 30 | TF | RW16L
+
+Identificador sem correspondência: 510 | 158 aeródromos afetados
+SBAC, SBAE, SBAN, SBAQ, SBAR, SBAT, SBAU, SBAX, SBBE, SBBG, SBBH, SBBI, SBBQ, SBBR, SBBU, SBBV, SBBW, SBCA, SBCB, SBCC, SBCF, SBCG, SBCH, SBCJ, SBCN, SBCO, SBCP, SBCR, SBCT, SBCX, SBCY, SBCZ, SBDB, SBDN, SBDO, SBEG, SBEN, SBES, SBFI, SBFL, SBFN, SBFS, SBFZ, SBGL, SBGM, SBGO, SBGP, SBGR, SBGV, SBHT, SBIC, SBIH, SBIL, SBIP, SBIZ, SBJA, SBJE, SBJH, SBJP, SBJU, SBJV, SBKG, SBKP, SBLE, SBLO, SBLS, SBMA, SBME, SBMG, SBMK, SBMN, SBMO, SBMQ, SBMS, SBNF, SBNM, SBNT, SBPA, SBPB, SBPF, SBPG, SBPJ, SBPK, SBPL, SBPO, SBPP, SBPS, SBPV, SBRB, SBRD, SBRF, SBRJ, SBRP, SBSC, SBSG, SBSJ, SBSL, SBSM, SBSN, SBSO, SBSP, SBSR, SBSV, SBTA, SBTB, SBTC, SBTD, SBTE, SBTF, SBTG, SBTK, SBTS, SBTT, SBTU, SBUA, SBUF, SBUG, SBUL, SBUR, SBUY, SBVC, SBVG, SBVT, SBYS, SBZM, SDCO, SDIY, SDP8, SDSC, SNBR, SNCP, SNDV, SNLN, SNPD, SNRU, SNTF, SNVB, SNZR, SSGG, SSIM, SSKW, SSRA, SSUM, SSVL, SWBC, SWBV, SWEE, SWEI, SWGN, SWII, SWJP, SWKO, SWKU, SWLC, SWPC, SWPI, SWSQ, SWUQ
+SBAC | Aeroporto Regional de Canoa Quebrada Dragão do Mar | IAC | RNP RWY 09 | AC00A | pág. 1 | IAC RNP RWY 09 | seq 40 | TF | RWY09
+SBAC | Aeroporto Regional de Canoa Quebrada Dragão do Mar | IAC | RNP RWY 27 | AC00B | pág. 1 | IAC RNP RWY 27 | seq 40 | TF | RWY27
+SBAE | Bauru - Arealva | IAC | RNP RWY 17 | AE00J | pág. 1 | IAC RNP RWY 17 | seq 30 | TF | RWY17
+SBAE | Bauru - Arealva | IAC | RNP RWY 35 | AE00K | pág. 1 | IAC RNP RWY 35 | seq 30 | TF | RWY35
+SBAN | Campo Marechal Márcio de Souza e Mello | IAC | ILS X OR LOC X RWY 24R | AN00W | pág. 1 | IAC ILS X or LOC X RWY 24R | seq 20 | CF | RW24R
+SBAN | Campo Marechal Márcio de Souza e Mello | IAC | ILS Y RWY 24R | AN00Z | pág. 1 | IAC ILS Y RWY 24R | seq 30 | CF | RW24R
+SBAN | Campo Marechal Márcio de Souza e Mello | IAC | RNP Y RWY 24R | AN00K | pág. 1 | IAC RNP Y RWY 24R | seq 30 | TF | RW24R
+SBAN | Campo Marechal Márcio de Souza e Mello | IAC | RNP Z RWY 06L | AN00J | pág. 1 | IAC RNP Z RWY 06L | seq 30 | TF | RW06L
+SBAN | Campo Marechal Márcio de Souza e Mello | IAC | VOR X RWY 24R | AN00U | pág. 1 | IAC VOR X RWY 24R | seq 20 | CF | RW24R
+SBAN | Campo Marechal Márcio de Souza e Mello | IAC | VOR Z RWY 06L | AN00T | pág. 1 | IAC VOR Z RWY 06L | seq 20 | CF | RW06L
+SBAQ | Bartolomeu de Gusmão | IAC | RNP RWY 17 | AQ00F | pág. 1 | IAC RNP RWY 17 | seq 40 | TF | RWY17
+SBAQ | Bartolomeu de Gusmão | IAC | RNP RWY 35 | AQ00G | pág. 1 | IAC RNP RWY 35 | seq 40 | TF | RWY35
+SBAR | Santa Maria | IAC | RNP Y RWY 30 | AR00H | pág. 1 | IAC RNP Y RWY 30 | seq 30 | TF | RWY30
+SBAR | Santa Maria | IAC | RNP Z RWY 12 | AR00G | pág. 1 | IAC RNP Z RWY 12 | seq 40 | TF | RWY12
+SBAT | Piloto Osvaldo Marques Dias | IAC | RNP RWY 04 | AT00I | pág. 1 | IAC RNP RWY 04 | seq 30 | TF | RWY04
+SBAT | Piloto Osvaldo Marques Dias | IAC | RNP RWY 22 | AT00J | pág. 1 | IAC RNP RWY 22 | seq 30 | TF | RWY22
+SBAU | Araçatuba | IAC | RNP RWY 05 | AU00C | pág. 1 | IAC RNP RWY 05 | seq 40 | TF | RWY05
+SBAU | Araçatuba | IAC | RNP RWY 23 | AU00D | pág. 1 | IAC RNP RWY 23 | seq 30 | TF | RWY23
+SBAX | Romeu Zema | IAC | RNP RWY 16 | AX00F | pág. 1 | IAC RNP RWY 16 | seq 30 | TF | RWY16
+SBAX | Romeu Zema | IAC | RNP RWY 34 | AX00G | pág. 1 | IAC RNP RWY 34 | seq 40 | TF | RWY34
+SBBE | Val de Cans - Júlio Cezar Ribeiro | IAC | RNP RWY 25 | BE01F | pág. 1 | IAC RNP RWY 25 | seq 40 | TF | RWY25
+SBBE | Val de Cans - Júlio Cezar Ribeiro | IAC | RNP X RWY 07 | BE02L | pág. 1 | IAC RNP X RWY 07 | seq 40 | TF | RWY07
+SBBG | Comandante Gustavo Kraemer | IAC | RNP RWY 06 | BG00J | pág. 1 | IAC RNP RWY 06 | seq 40 | TF | RWY06
+SBBG | Comandante Gustavo Kraemer | IAC | RNP RWY 24 | BG00K | pág. 1 | IAC RNP RWY 24 | seq 40 | TF | RWY24
+SBBH | Pampulha - Carlos Drummond de Andrade | IAC | LOC RWY 13 | BH01H | pág. 1 | IAC LOC RWY 13 | seq 50 | CF | RWY13
+SBBH | Pampulha - Carlos Drummond de Andrade | IAC | RNP Z RWY 13 | BH02K | pág. 1 | IAC RNP Z RWY 13 | seq 40 | TF | RWY13
+SBBI | Bacacheri | IAC | RNP Z RWY 18 | BI02B | pág. 1 | IAC RNP Z RWY 18 | seq 50 | TF | RWY18
+SBBI | Bacacheri | IAC | RNP Z RWY 36 | BI00B | pág. 1 | IAC RNP Z RWY 36 | seq 60 | TF | RWY36
+SBBI | Bacacheri | IAC | VOR Z RWY 36 | BI00F | pág. 1 | IAC VOR Z RWY 36 | seq 40 | CF | RWY36
+SBBQ | Major Brigadeiro Doorgal Borges | IAC | RNP RWY 18 | BQ00G | pág. 1 | IAC RNP RWY 18 | seq 30 | TF | RWY18
+SBBQ | Major Brigadeiro Doorgal Borges | IAC | RNP RWY 36 | BQ00H | pág. 1 | IAC RNP RWY 36 | seq 40 | TF | RWY36
+SBBR | Presidente Juscelino Kubitschek | IAC |  ILS Z RWY 11R | BR02C | pág. 1 | IAC ILS Z RWY 11R | seq 30 | CF | RW11R
+SBBR | Presidente Juscelino Kubitschek | IAC | ILS T OR LOC T RWY 11R | BR04F | pág. 1 | IAC ILS T or LOC T RWY 11R | seq 40 | CF | RW11R
+SBBR | Presidente Juscelino Kubitschek | IAC | ILS T RWY 29R | BR04R | pág. 1 | IAC ILS T RWY 29R | seq 30 | CF | RW29R
+SBBR | Presidente Juscelino Kubitschek | IAC | ILS U OR LOC U RWY 11L | BR04G | pág. 1 | IAC ILS U or LOC U RWY 11L | seq 50 | CF | RW11L
+SBBR | Presidente Juscelino Kubitschek | IAC | ILS U RWY 29L | BR04B | pág. 1 | IAC ILS U RWY 29L | seq 40 | CF | RW29L
+SBBR | Presidente Juscelino Kubitschek | IAC | ILS V RWY 11R | BR04C | pág. 1 | IAC ILS V RWY 11R | seq 30 | CF | RW11R
+SBBR | Presidente Juscelino Kubitschek | IAC | ILS W OR LOC W RWY 11L | BR01P | pág. 1 | IAC ILS W or LOC W RWY 11L | seq 50 | CF | RW11L
+SBBR | Presidente Juscelino Kubitschek | IAC | ILS W OR LOC W RWY 29L | BR04E | pág. 1 | IAC ILS W or LOC W RWY 29L | seq 50 | CF | RW29L
+SBBR | Presidente Juscelino Kubitschek | IAC | ILS X OR LOC X RWY 11R | BR01O | pág. 1 | IAC ILS X or LOC X RWY 11R | seq 40 | CF | RW11R
+SBBR | Presidente Juscelino Kubitschek | IAC | ILS X OR LOC X RWY 29L | BR02N | pág. 1 | IAC ILS X or LOC X RWY 29L | seq 50 | CF | RW29L
+SBBR | Presidente Juscelino Kubitschek | IAC | ILS Y OR LOC Y RWY 29R | BR04S | pág. 1 | IAC ILS Y or LOC Y RWY 29R | seq 30 | CF | RWY29
+SBBR | Presidente Juscelino Kubitschek | IAC | ILS Y RWY 11L | BR02B | pág. 1 | IAC ILS Y RWY 11L | seq 40 | CF | RW11L
+SBBR | Presidente Juscelino Kubitschek | IAC | ILS Z RWY 29L | BR02E | pág. 1 | IAC ILS Z RWY 29L | seq 40 | CF | RW29L
+SBBR | Presidente Juscelino Kubitschek | IAC | RNP V RWY 11R | BR00B | pág. 1 | IAC RNP V RWY 11R | seq 40 | TF | RW11R
+SBBR | Presidente Juscelino Kubitschek | IAC | RNP V RWY 29L | BR04D | pág. 1 | IAC RNP V RWY 29L | seq 50 | TF | RW29L
+SBBR | Presidente Juscelino Kubitschek | IAC | RNP W RWY 11L | BR00A | pág. 1 | IAC RNP W RWY 11L | seq 60 | TF | RW11L
+SBBR | Presidente Juscelino Kubitschek | IAC | RNP W RWY 29L (AR) | BR03Z | pág. 1 | IAC RNP W RWY 29L (AR) | seq 40 | TF | RW29L
+SBBR | Presidente Juscelino Kubitschek | IAC | RNP X RWY 11L (AR) | BR03X | pág. 1 | IAC RNP X RWY 11L (AR) | seq 40 | TF | RW11L
+SBBR | Presidente Juscelino Kubitschek | IAC | RNP X RWY 29L | BR03R | pág. 1 | IAC RNP X RWY 29L | seq 50 | TF | RW29L
+SBBR | Presidente Juscelino Kubitschek | IAC | RNP Y RWY 11R (AR) | BR03Y | pág. 1 | IAC RNP Y RWY 11R (AR) | seq 30 | TF | RW11R
+SBBR | Presidente Juscelino Kubitschek | IAC | RNP Y RWY 29R | BR00D | pág. 1 | IAC RNP Y RWY 29R | seq 40 | TF | RW29R
+SBBR | Presidente Juscelino Kubitschek | IAC | RNP Z RWY 11L | BR02A | pág. 1 | IAC RNP Z RWY 11L | seq 40 | TF | RW11L
+SBBR | Presidente Juscelino Kubitschek | IAC | RNP Z RWY 29R (AR) | BR04A | pág. 1 | IAC RNP Z RWY 29R (AR) | seq 30 | TF | RW29R
+SBBU | Bauru | IAC | RNP Z RWY 14 | BU00L | pág. 1 | IAC RNP Z RWY 14 | seq 40 | TF | RWY14
+SBBU | Bauru | IAC | RNP Z RWY 32 | BU00M | pág. 1 | IAC RNP Z RWY 32 | seq 40 | TF | RWY32
+SBBV | Atlas Brasil Cantanhede | IAC | ILS T OR LOC T RWY 08 | BV00Y | pág. 1 | IAC ILS T or LOC T RWY 08 | seq 30 | CF | RWY08
+SBBV | Atlas Brasil Cantanhede | IAC | ILS U OR LOC U RWY 08 | BV00I | pág. 1 | IAC ILS U or LOC U RWY 08 | seq 40 | CF | RWY08
+SBBV | Atlas Brasil Cantanhede | IAC | ILS W RWY 08 | BV00G | pág. 1 | IAC ILS W RWY 08 | seq 30 | CF | RWY08
+SBBV | Atlas Brasil Cantanhede | IAC | RNP Y RWY 26 | BV00O | pág. 1 | IAC RNP Y RWY 26 | seq 40 | TF | RWY26
+SBBV | Atlas Brasil Cantanhede | IAC | RNP Z RWY 08 | BV00N | pág. 1 | IAC RNP Z RWY 08 | seq 40 | TF | RWY08
+SBBW | Barra do Garças | IAC | RNP RWY 07 | BW00G | pág. 1 | IAC RNP RWY 07 | seq 40 | TF | RWY07
+SBBW | Barra do Garças | IAC | RNP RWY 25 | BW00H | pág. 1 | IAC RNP RWY 25 | seq 40 | TF | RWY25
+SBCA | Regional do Oeste - Cel Adalberto Mendes da Silva | IAC | RNP RWY 15 | CA00K | pág. 1 | IAC RNP RWY 15 | seq 40 | TF | RWY15
+SBCA | Regional do Oeste - Cel Adalberto Mendes da Silva | IAC | RNP RWY 33 | CA00L | pág. 1 | IAC RNP RWY 33 | seq 40 | TF | RWY33
+SBCB | Cabo Frio | IAC | RNP W RWY 28 | CB00G | pág. 1 | IAC RNP W RWY 28 | seq 40 | TF | RWY28
+SBCB | Cabo Frio | IAC | RNP X RWY 10 | CB00F | pág. 1 | IAC RNP X RWY 10 | seq 40 | TF | RWY10
+SBCB | Cabo Frio | IAC | RNP Y RWY 28 | CB00E | pág. 1 | IAC RNP Y RWY 28 | seq 40 | TF | RWY28
+SBCB | Cabo Frio | IAC | RNP Z RWY 10 | CB00D | pág. 1 | IAC RNP Z RWY 10 | seq 40 | TF | RWY10
+SBCC | Campo de Provas Brigadeiro Veloso (CPBV) | IAC | 	RNP Y RWY 12 | CC00N | pág. 1 | IAC RNP Y RWY 12 | seq 40 | TF | RWY12
+SBCC | Campo de Provas Brigadeiro Veloso (CPBV) | IAC | ILS W RWY 12 | CC00P | pág. 1 | IAC ILS W RWY 12 | seq 30 | TF | RWY12
+SBCC | Campo de Provas Brigadeiro Veloso (CPBV) | IAC | ILS Z OR LOC Z RWY 12 | CC00H | pág. 1 | IAC ILS Z or LOC Z RWY 12 | seq 30 | CF | RWY12
+SBCC | Campo de Provas Brigadeiro Veloso (CPBV) | IAC | RNP Z RWY 30 | CC00O | pág. 1 | IAC RNP Z RWY 30 | seq 40 | TF | RWY30
+SBCF | Tancredo Neves | IAC | ILS X RWY 16 | CF00Y | pág. 1 | IAC ILS X RWY 16 | seq 30 | CF | RWY16
+SBCF | Tancredo Neves | IAC | ILS X RWY 34 | CF03C | pág. 1 | IAC ILS X RWY 34 | seq 30 | CF | RWY34
+SBCF | Tancredo Neves | IAC | ILS Y RWY 16 | CF03O | pág. 1 | IAC ILS Y RWY 16 | seq 30 | CF | RWY16
+SBCF | Tancredo Neves | IAC | ILS Y RWY 34 | CF03U | pág. 1 | IAC ILS Y RWY 34 | seq 30 | CF | RWY34
+SBCF | Tancredo Neves | IAC | ILS Z OR LOC Z RWY 16 | CF02C | pág. 1 | IAC ILS Z or LOC Z RWY 16 | seq 40 | CF | RWY16
+SBCF | Tancredo Neves | IAC | ILS Z OR LOC Z RWY 34 | CF03B | pág. 1 | IAC ILS Z or LOC Z RWY 34 | seq 40 | CF | RWY34
+SBCF | Tancredo Neves | IAC | RNP X RWY 16 | CF03R | pág. 1 | IAC RNP X RWY 16 | seq 40 | TF | RWY16
+SBCF | Tancredo Neves | IAC | RNP X RWY 34 | CF03S | pág. 1 | IAC RNP X RWY 34 | seq 40 | TF | RWY34
+SBCF | Tancredo Neves | IAC | RNP Y RWY 16 | CF03N | pág. 1 | IAC RNP Y RWY 16 | seq 40 | TF | RWY16
+SBCF | Tancredo Neves | IAC | RNP Y RWY 34  | CF03T | pág. 1 | IAC RNP Y RWY 34 | seq 40 | TF | RWY34
+SBCF | Tancredo Neves | IAC | RNP Z RWY 16 | CF01F | pág. 1 | IAC RNP Z RWY 16 | seq 40 | TF | RWY16
+SBCF | Tancredo Neves | IAC | RNP Z RWY 34 | CF03D | pág. 1 | IAC RNP Z RWY 34 | seq 40 | TF | RWY34
+SBCF | Tancredo Neves | IAC | VOR RWY 16 | CF01D | pág. 1 | IAC VOR RWY 16 | seq 40 | CF | RWY16
+SBCG | Campo Grande - Ueze Elias Zahran | IAC | ILS X RWY 06 | CG00O | pág. 1 | IAC ILS X RWY 06 | seq 30 | CF | RWY06
+SBCG | Campo Grande - Ueze Elias Zahran | IAC | ILS Y OR LOC Y RWY 06 | CG00P | pág. 1 | IAC ILS Y or LOC Y RWY 06 | seq 30 | CF | RWY06
+SBCG | Campo Grande - Ueze Elias Zahran | IAC | RNP Y RWY 24 | CG00X | pág. 1 | IAC RNP Y RWY 24 | seq 40 | TF | RWY24
+SBCG | Campo Grande - Ueze Elias Zahran | IAC | RNP Z RWY 06 | CG00W | pág. 1 | IAC RNP Z RWY06 | seq 30 | TF | RWY06
+SBCG | Campo Grande - Ueze Elias Zahran | IAC | VOR W RWY 24 | CG00U | pág. 1 | IAC VOR W RWY 24 | seq 40 | CF | RWY24
+SBCH | Serafin Enoss Bertaso | IAC | RNP RWY 30 | CH00J | pág. 1 | IAC RNP RWY 30 | seq 40 | TF | RWY30
+SBCH | Serafin Enoss Bertaso | IAC | RNP Y RWY 12 (AR) | CH00A | pág. 1 | IAC RNP Y RWY 12 (AR) | seq 40 | TF | RWY12
+SBCH | Serafin Enoss Bertaso | IAC | RNP Z RWY 12 | CH00F | pág. 1 | IAC RNP Z RWY 12 | seq 40 | TF | RWY12
+SBCJ | Carajás | IAC | RNP RWY 10 | CJ00M | pág. 1 | IAC RNP RWY 10 | seq 40 | TF | RWY10
+SBCJ | Carajás | IAC | RNP RWY 28 | CJ00N | pág. 1 | IAC RNP RWY 28 | seq 40 | TF | RWY28
+SBCN | Nelson Rodrigues Guimarães | IAC | RNP RWY 09 | CN00E | pág. 1 | IAC RNP RWY 09 | seq 50 | TF | RWY09
+SBCO | Campo Nossa Senhora de Fátima | IAC | RNP Y RWY 31 | CO01D | pág. 1 | IAC RNP Y RWY 31 | seq 30 | TF | RWY31
+SBCO | Campo Nossa Senhora de Fátima | IAC | RNP Z RWY 13 | CO01B | pág. 1 | IAC RNP Z RWY 13 | seq 30 | TF | RWY13
+SBCO | Campo Nossa Senhora de Fátima | IAC | RNP Z RWY 31 | CO01C | pág. 1 | IAC RNP Z RWY 31 | seq 30 | TF | RWY31
+SBCO | Campo Nossa Senhora de Fátima | IAC | VOR X RWY 31 | CO00M | pág. 1 | IAC VOR X RWY 31 | seq 30 | CF | RWY31
+SBCP | Bartolomeu Lisandro | IAC | RNP W RWY 25 | CP00K | pág. 1 | IAC RNP W RWY 25 | seq 40 | TF | RWY25
+SBCP | Bartolomeu Lisandro | IAC | RNP X RWY 07 | CP00H | pág. 1 | IAC RNP X RWY 07 | seq 50 | TF | RWY07
+SBCP | Bartolomeu Lisandro | IAC | RNP Y RWY 07 | CP00J | pág. 1 | IAC RNP Y RWY 07 | seq 40 | TF | RWY07
+SBCP | Bartolomeu Lisandro | IAC | RNP Z RWY 25 | CP00l | pág. 1 | IAC RNP Z RWY 25 | seq 40 | TF | RWY25
+SBCR | Corumbá | IAC | RNP RWY 09 | CR00J | pág. 1 | IAC RNP RWY 09 | seq 40 | TF | RWY09
+SBCR | Corumbá | IAC | RNP RWY 27 | CR00F | pág. 1 | IAC RNP RWY 27 | seq 30 | TF | RWY27
+SBCT | Afonso Pena | IAC | ILS W RWY 33 | CT00S | pág. 1 | IAC ILS W RWY 33 | seq 30 | CF | RWY33
+SBCT | Afonso Pena | IAC | ILS X CAT I & II RWY 15 | CT00Q | pág. 1 | IAC ILS X CAT I & II RWY 15 | seq 30 | CF | RWY15
+SBCT | Afonso Pena | IAC | ILS Y OR LOC Y RWY 33 | CT03Z | pág. 1 | IAC ILS Y or LOC Y RWY 33 | seq 40 | CF | RWY33
+SBCT | Afonso Pena | IAC | ILS Z OR LOC Z CAT I & II RWY 15 | CT03Y | pág. 1 | IAC ILS Z or LOC Z CAT I & II RWY 15 | seq 40 | CF | RWY15
+SBCT | Afonso Pena | IAC | RNP RWY 11 | CT03T | pág. 1 | IAC RNP RWY 11 | seq 30 | TF | RWY11
+SBCT | Afonso Pena | IAC | RNP RWY 29 | CT03U | pág. 1 | IAC RNP RWY 29 | seq 40 | TF | RWY29
+SBCT | Afonso Pena | IAC | RNP Y RWY 33 | CT01F | pág. 1 | IAC RNP Y RWY 33 | seq 50 | TF | RWY33
+SBCT | Afonso Pena | IAC | RNP Z RWY 15 | CT01E | pág. 1 | IAC RNP Z RWY 15 | seq 40 | TF | RWY15
+SBCX | Hugo Cantergiani | IAC | RNP X RWY 15 (AR) | CX00L | pág. 1 | IAC RNP X RWY 15 (AR) | seq 40 | TF | RWY15
+SBCX | Hugo Cantergiani | IAC | RNP Y RWY 33 (AR) | CX00B | pág. 1 | IAC RNP Y RWY 33 (AR) | seq 40 | TF | RWY33
+SBCX | Hugo Cantergiani | IAC | RNP Z RWY 15 | CX00G | pág. 1 | IAC RNP Z RWY 15 | seq 40 | TF | RWY15
+SBCX | Hugo Cantergiani | IAC | RNP Z RWY 33 | CX00H | pág. 1 | IAC RNP Z RWY 33 | seq 40 | TF | RWY33
+SBCY | Marechal Rondon | IAC | ILS W OR LOC W RWY 35 | CY00K | pág. 1 | IAC ILS W or LOC W RWY 35 | seq 40 | CF | RWY35
+SBCY | Marechal Rondon | IAC | ILS X RWY 35 | CY00J | pág. 1 | IAC ILS X RWY 35 | seq 30 | CF | RWY35
+SBCY | Marechal Rondon | IAC | RNP W RWY 35 | CY00O | pág. 1 | IAC RNP W RWY 35 | seq 40 | TF | RWY35
+SBCY | Marechal Rondon | IAC | RNP X RWY 17 | CY01A | pág. 1 | IAC RNP X RWY 17 | seq 40 | TF | RWY17
+SBCY | Marechal Rondon | IAC | RNP Y RWY 17 | CY00N | pág. 1 | IAC RNP Y RWY 17 | seq 40 | TF | RWY17
+SBCZ | Cruzeiro do Sul | IAC | RNP X RWY 28 | CZ00F | pág. 1 | IAC RNP X RWY 28 | seq 40 | TF | RWY28
+SBCZ | Cruzeiro do Sul | IAC | RNP Z RWY 10 | CZ00E | pág. 1 | IAC RNP Z RWY 10 | seq 30 | TF | RWY10
+SBDB | Bonito | IAC | RNP Z RWY 18 | DB00A | pág. 1 | IAC RNP Z RWY 18 | seq 30 | TF | RWY18
+SBDB | Bonito | IAC | RNP Z RWY 36 | BD00E | pág. 1 | IAC RNP Z RWY 36 | seq 30 | TF | RWY36
+SBDN | Presidente Prudente | IAC | RNP RWY 12 | DN00G | pág. 1 | IAC RNP RWY 12 | seq 30 | TF | RWY12
+SBDN | Presidente Prudente | IAC | RNP RWY 30 | DN00K | pág. 1 | IAC RNP RWY 30 | seq 30 | TF | RWY30
+SBDO | Dourados | IAC | RNP RWY 06 | DO00K | pág. 1 | IAC RNP RWY 06 | seq 40 | TF | RWY06
+SBDO | Dourados | IAC | RNP RWY 24 | DO00G | pág. 1 | IAC RNP RWY 24 | seq 40 | TF | RWY24
+SBEG | Eduardo Gomes | IAC |  ILS Y OR LOC Y RWY 11 | EG02P | pág. 1 | ILS Y or LOC Y RWY 11 | seq 40 | CF | RWY11
+SBEG | Eduardo Gomes | IAC | ILS W RWY 11 | EG01Y | pág. 1 | ILS W RWY 11 | seq 30 | CF | RWY11
+SBEG | Eduardo Gomes | IAC | RNP RWY 11 | EG00M | pág. 1 | IAC RNP RWY 11 | seq 40 | TF | RWY11
+SBEG | Eduardo Gomes | IAC | RNP RWY 29 | EG00N | pág. 1 | IAC RNP RWY 29 | seq 40 | TF | RWY29
+SBEN | Plataforma Fixa Central de Enchova PCE-1 | SID | RNAV BUTRU 1A | EN00A | pág. 1 | SID RNAV BUTRU 1A | seq 30 | TF | UMSEM
+SBES | Tenente Jorge Henrique Möller | IAC | RNP Z RWY 07 | ES00F | pág. 1 | IAC RNP Z RWY 07 | seq 30 | TF | RWY07
+SBES | Tenente Jorge Henrique Möller | IAC | RNP Z RWY 25 | ES00Z | pág. 1 | IAC RNP Z RWY 25 | seq 30 | TF | RWY25
+SBFI | Cataratas | IAC | ILS X RWY 15 | FI00K | pág. 1 | IAC ILS X RWY 15 | seq 30 | CF | RWY15
+SBFI | Cataratas | IAC | RNP Z RWY 15 | FI00O | pág. 1 | IAC RNP Z RWY 15 | seq 40 | TF | RWY15
+SBFL | Hercílio Luz | IAC | ILS X RWY 14 | FL00P | pág. 1 | IAC ILS X RWY14 | seq 40 | CF | RWY14
+SBFL | Hercílio Luz | IAC | ILS Z OR LOC Z RWY 14 | FL01U | pág. 1 | IAC ILS Z or LOC Z RWY 14 | seq 50 | CF | RWY14
+SBFL | Hercílio Luz | IAC | RNP Y RWY 32 | FL00V | pág. 1 | IAC RNP Y RWY32 | seq 40 | TF | RWY32
+SBFL | Hercílio Luz | IAC | RNP Z RWY 14 | FL00U | pág. 1 | IAC RNP Z RWY14 | seq 50 | TF | RWY14
+SBFN | Fernando de Noronha | IAC | RNP Y RWY 12 (AR) | FN00M | pág. 1 | IAC RNP Y RWY 12 (AR) | seq 30 | TF | RWY12
+SBFN | Fernando de Noronha | IAC | RNP Y RWY 12 (AR) | FN00M | pág. 2 | IAC RNP Y RWY 12 (AR) | seq 30 | TF | RWY12
+SBFN | Fernando de Noronha | IAC | RNP Y RWY 30 (AR) | FN00N | pág. 1 | IAC RNP Y RWY 30 (AR) | seq 30 | TF | RWY30
+SBFN | Fernando de Noronha | IAC | RNP Y RWY 30 (AR) | FN00N | pág. 2 | IAC RNP Y RWY 30 (AR) | seq 30 | TF | RWY30
+SBFS | Farol de São Tomé | IAC |  RNP RWY 15 | FS00H | pág. 1 | IAC RNP RWY 15 | seq 40 | TF | RWY15
+SBFS | Farol de São Tomé | IAC | RNP RWY 33 | FS00I | pág. 1 | IAC RNP RWY 33 | seq 40 | TF | RWY33
+SBFZ | Pinto Martins | IAC | ILS X RWY 13 | FZ00G | pág. 1 | IAC ILS X RWY 13 | seq 30 | CF | RWY13
+SBFZ | Pinto Martins | IAC | ILS Y OR LOC Y RWY 13 | FZ00H | pág. 1 | IAC ILS Y or LOC Y RWY 13 | seq 40 | CF | RWY13
+SBFZ | Pinto Martins | IAC | RNP RWY 31 | FZ00Q | pág. 1 | IAC RNP RWY 31 | seq 40 | TF | RWY31
+SBFZ | Pinto Martins | IAC | RNP Y RWY 13 | FZ00P | pág. 1 | IAC RNP Y RWY 13 | seq 40 | TF | RWY13
+SBFZ | Pinto Martins | IAC | VOR RWY 31 | FZ01T | pág. 1 | IAC VOR RWY 31 | seq 40 | CF | RWY31
+SBFZ | Pinto Martins | IAC | VOR Y RWY 13 | FZ01S | pág. 1 | IAC VOR Y RWY 13 | seq 40 | CF | RWY13
+SBGL | Galeão - Antônio Carlos Jobim | IAC | ILS R OR LOC R RWY 15 | GL04P | pág. 1 | IAC ILS R or LOC R RWY 15 | seq 20 | CF | UTKUP
+SBGL | Galeão - Antônio Carlos Jobim | IAC | ILS R OR LOC R RWY 15 | GL04P | pág. 1 | IAC ILS R or LOC R RWY 15 | seq 30 | CF | RWY15
+SBGL | Galeão - Antônio Carlos Jobim | IAC | ILS T OR LOC T RWY 10 | GL01E | pág. 1 | IAC ILS T or LOC T RWY 10 | seq 50 | CF | RWY10
+SBGL | Galeão - Antônio Carlos Jobim | IAC | ILS U CAT II RWY 10 | GL01H | pág. 1 | IAC ILS U CAT II RWY 10 | seq 40 | CF | RWY10
+SBGL | Galeão - Antônio Carlos Jobim | IAC | ILS V OR LOC V RWY 28 | GL01D | pág. 1 | IAC ILS V or LOC V RWY 28 | seq 40 | CF | RWY28
+SBGL | Galeão - Antônio Carlos Jobim | IAC | ILS W RWY 28 | GL00Z | pág. 1 | IAC ILS W RWY 28 | seq 30 | CF | RWY28
+SBGL | Galeão - Antônio Carlos Jobim | IAC | ILS X OR LOC X RWY 10 | GL01A | pág. 1 | IAC ILS X or LOC X RWY 10 | seq 40 | CF | RWY10
+SBGL | Galeão - Antônio Carlos Jobim | IAC | ILS Z RWY 15 | GL04O | pág. 1 | IAC ILS Z RWY 15 | seq 30 | CF | RWY15
+SBGL | Galeão - Antônio Carlos Jobim | IAC | RNP W RWY 33 | GL04A | pág. 1 | IAC RNP W RWY 33 | seq 50 | TF | RWY33
+SBGL | Galeão - Antônio Carlos Jobim | IAC | RNP Y RWY 10 | GL00U | pág. 1 | IAC RNP Y RWY 10 | seq 50 | TF | RWY10
+SBGL | Galeão - Antônio Carlos Jobim | IAC | RNP Y RWY 28 | GL00R | pág. 1 | IAC RNP Y RWY 28 | seq 40 | TF | RWY28
+SBGL | Galeão - Antônio Carlos Jobim | IAC | RNP Z RWY 15 | GL00T | pág. 1 | IAC RNP Z RWY 15 | seq 10 | CF | UTKUP
+SBGL | Galeão - Antônio Carlos Jobim | IAC | RNP Z RWY 33 (AR) | GL05F | pág. 1 | IAC RNP Z RWY 33 (AR) | seq 60 | TF | RWY33
+SBGM | Guajara-Mirim | IAC | RNP Y RWY 35 | GM00M | pág. 1 | IAC RNP Y RWY 35 | seq 30 | TF | RWY35
+SBGM | Guajara-Mirim | IAC | RNP Z RWY 17 | GM00L | pág. 1 | IAC RNP Z RWY 17 | seq 30 | TF | RWY17
+SBGO | Santa Genoveva | IAC | RNP W RWY 14 | GO00J | pág. 1 | IAC RNP W RWY14 | seq 40 | TF | RWY14
+SBGO | Santa Genoveva | IAC | RNP X RWY 14 | GO00P | pág. 1 | IAC RNP X RWY 14 | seq 30 | TF | RWY14
+SBGO | Santa Genoveva | IAC | RNP Z RWY 32 | GO00K | pág. 1 | IAC RNP Z RWY 32 | seq 40 | TF | RWY32
+SBGP | EMBRAER - Unidade Gavião Peixoto | IAC | RNP U RWY 20L | GP00C | pág. 1 | IAC RNP U RWY 20L | seq 30 | TF | RW20L
+SBGP | EMBRAER - Unidade Gavião Peixoto | IAC | RNP V RWY 02R | GP00B | pág. 1 | IAC RNP V RWY 02R | seq 30 | TF | RW02R
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | ILS M RWY 28R | GR06D | pág. 1 | IAC ILS M RWY 28R | seq 30 | CF | RW28R
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | ILS N CAT I & II OR LOC N RWY 10L | GR05E | pág. 1 | IAC ILS N CAT I & II or LOC N RWY 10L | seq 40 | CF | RW10L
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | ILS O CAT I & II RWY 10L | GR00V | pág. 1 | IAC ILS O CAT I & II RWY 10L | seq 30 | CF | RW10L
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | ILS P CAT II & III RWY 10R | GR01F | pág. 1 | IAC ILS P CAT II & III RWY 10R | seq 40 | CF | RW10R
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | ILS P OR LOC P RWY 10R | GR05D | pág. 1 | IAC ILS P or LOC P RWY 10R | seq 50 | CF | RW10R
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | ILS Q CAT II & III RWY 10R | GR03V | pág. 1 | ILS Q CAT II & III RWY 10R | seq 30 | CF | RW10R
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | ILS Q RWY 10R | GR04P | pág. 1 | IAC ILS Q RWY 10R | seq 30 | CF | RW10R
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | ILS R RWY 10R | GR05Z | pág. 1 | IAC ILS R RWY 10R | seq 30 | CF | RW10R
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | ILS T RWY 28R | GR00Z | pág. 1 | IAC ILS T RWY 28R | seq 30 | CF | RW28R
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | ILS W CAT I & II RWY 10L | GR06B | pág. 1 | IAC ILS W CAT I & II RWY 10L | seq 30 | CF | RW10L
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | ILS W OR LOC W RWY 28R | GR05C | pág. 1 | IAC ILS W or LOC W RWY 28R | seq 40 | CF | RW28R
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | ILS W RWY 28L | GR00X | pág. 1 | IAC ILS W RWY 28L | seq 30 | CF | RW28L
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | ILS Y RWY 10R | GR04N | pág. 1 | IAC ILS Y RWY 10R | seq 30 | CF | RW10R
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | ILS Y RWY 28L | GR03Z | pág. 1 | IAC ILS Y RWY 28L | seq 30 | CF | RW28L
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | ILS Z OR LOC Z RWY 28L | GR05F | pág. 1 | IAC ILS Z or LOC Z RWY 28L | seq 40 | CF | RW28L
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | RNP M RWY 28R | GR06C | pág. 1 | IAC RNP M RWY 28R | seq 40 | TF | RW28R
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | RNP S RWY 10L (AR) | GR05A | pág. 1 | IAC RNP S RWY 10L (AR) | seq 40 | TF | RW10L
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | RNP T RWY 10L | GR04W | pág. 1 | IAC RNP T RWY 10L | seq 40 | TF | RW10L
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | RNP V RWY 28R | GR04Z | pág. 1 | IAC RNP V RWY 28R | seq 40 | TF | RW28R
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | RNP W RWY 10L | GR06A | pág. 1 | IAC RNP W RWY 10L | seq 40 | TF | RW10L
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | RNP X RWY 10R | GR04X | pág. 1 | IAC RNP X RWY 10R | seq 40 | TF | RW10R
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | RNP X RWY 28L | GR00U | pág. 1 | IAC RNP X RWY 28L | seq 40 | TF | RW28L
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | RNP Y RWY 10R | GR04C | pág. 1 | IAC RNP Y RWY 10R | seq 40 | TF | RW10R
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | RNP Z RWY 28L | GR04Y | pág. 1 | IAC RNP Z RWY 28L | seq 30 | TF | RW28L
+SBGV | Coronel Altino Machado | IAC | RNP RWY 07 | GV00C | pág. 1 | IAC RNP RWY 07 | seq 40 | TF | RWY07
+SBGV | Coronel Altino Machado | IAC | RNP RWY 25 | GV00B | pág. 1 | IAC RNP RWY 25 | seq 30 | TF | RWY
+SBHT | Altamira | IAC | RNP RWY 07 | HT00H | pág. 1 | IAC RNP RWY 07 | seq 40 | TF | RWY07
+SBHT | Altamira | IAC | RNP RWY 25 | HT00I | pág. 1 | IAC RNP RWY 25 | seq 40 | TF | RWY25
+SBIC | Itacoatiara | IAC | RNP RWY 14 | IC00G | pág. 1 | IAC RNP RWY 14 | seq 30 | TF | RWY14
+SBIC | Itacoatiara | IAC | RNP RWY 32 | IC00H | pág. 1 | IAC RNP RWY 32 | seq 30 | TF | RWY32
+SBIH | Itaituba | IAC | RNP Y RWY 24 | IH00F | pág. 1 | IAC RNP Y RWY 24 | seq 40 | TF | RWY24
+SBIH | Itaituba | IAC | RNP Z RWY 06 | IH00E | pág. 1 | IAC RNP Z RWY 06 | seq 40 | TF | RWY06
+SBIL | Jorge Amado | IAC | RNP RWY 11 | IL00J | pág. 1 | IAC RNP RWY 11 | seq 30 | TF | RWY11
+SBIL | Jorge Amado | IAC | RNP RWY 29 | IL00M | pág. 1 | IAC RNP RWY 29 | seq 30 | TF | RWY29
+SBIP | Usiminas | IAC | RNP Y RWY 23 | IP00F | pág. 1 | IAC RNP Y RWY 23 | seq 40 | TF | RWY23
+SBIP | Usiminas | IAC | RNP Z RWY 05 | IP00E | pág. 1 | IAC RNP Z RWY 05 | seq 40 | TF | RWY05
+SBIZ | Prefeito Renato Moreira | IAC | RNP RWY 07 | IZ00H | pág. 1 | IAC RNP RWY 07 | seq 30 | TF | RWY07
+SBIZ | Prefeito Renato Moreira | IAC | RNP RWY 25 | IZ00I | pág. 1 | IAC RNP RWY 25 | seq 30 | TF | RWY25
+SBJA | Regional Sul | IAC | RNP RWY 05 | JA00A | pág. 1 | IAC RNP RWY 05 | seq 30 | TF | RWY05
+SBJA | Regional Sul | IAC | RNP RWY 23 | JA00B | pág. 1 | IAC RNP RWY 23 | seq 40 | TF | RWY23
+SBJE | Comandante Ariston Pessoa | IAC | RNP RWY 08 | JE00A | pág. 1 | IAC RNP RWY 08 | seq 30 | TF | RWY08
+SBJE | Comandante Ariston Pessoa | IAC | RNP RWY 26 | JE00B | pág. 1 | IAC RNP RWY 26 | seq 30 | TF | RWY26
+SBJH | São Paulo Catarina Aeroporto Executivo | IAC | RNP X RWY 12 | JH00A | pág. 1 | IAC RNP X RWY12 | seq 40 | TF | RWY12
+SBJH | São Paulo Catarina Aeroporto Executivo | IAC | RNP Y RWY 30 | JH00D | pág. 1 | IAC RNP Y RWY 30 | seq 30 | TF | RWY30
+SBJH | São Paulo Catarina Aeroporto Executivo | IAC | RNP Z RWY 30 (AR) | JH00B | pág. 1 | IAC RNP Z RWY 30 (AR) | seq 40 | TF | RWY30
+SBJP | Presidente Castro Pinto | IAC | RNP RWY 16 | JP00G | pág. 1 | IAC RNP RWY 16 | seq 40 | TF | RWY16
+SBJP | Presidente Castro Pinto | IAC | RNP RWY 34 | JP00H | pág. 1 | IAC RNP RWY 34 | seq 30 | TF | RWY34
+SBJU | Orlando Bezerra de Menezes | IAC | RNP RWY 13 | JU00F | pág. 1 | IAC RNP RWY 13 | seq 50 | TF | RWY13
+SBJU | Orlando Bezerra de Menezes | IAC | RNP RWY 31 | JU00G | pág. 1 | IAC RNP RWY 31 | seq 40 | TF | RWY31
+SBJV | Lauro Carneiro de Loyola | IAC | ILS W OR LOC W RWY 33 | JV01B | pág. 1 | IAC ILS W or LOC W RWY 33 | seq 30 | CF | RWY33
+SBJV | Lauro Carneiro de Loyola | IAC | ILS Y RWY 33 | JV00H | pág. 1 | IAC ILS Y RWY 33 | seq 30 | CF | RWY33
+SBJV | Lauro Carneiro de Loyola | IAC | RNP Y RWY 15 (AR) | JV01N | pág. 1 | IAC RNP Y RWY 15 (AR) | seq 40 | TF | RWY15
+SBJV | Lauro Carneiro de Loyola | IAC | RNP Y RWY 33 (AR) | JV01O | pág. 1 | IAC RNP Y RWY 33 (AR) | seq 40 | TF | RWY33
+SBJV | Lauro Carneiro de Loyola | IAC | RNP Z RWY 33 | JV00K | pág. 1 | IAC RNP Z RWY 33 | seq 30 | TF | RWY33
+SBKG | Presidente João Suassuna | IAC | RNP RWY 15 | KG00F | pág. 1 | IAC RNP RWY 15 | seq 40 | TF | RWY15
+SBKG | Presidente João Suassuna | IAC | RNP RWY 33 | KG00G | pág. 1 | IAC RNP RWY 33 | seq 40 | TF | RWY33
+SBKP | Viracopos | IAC | ILS X OR LOC X RWY 15 | KP03X | pág. 1 | IAC ILS X or LOC X RWY 15 | seq 40 | CF | RWY15
+SBKP | Viracopos | IAC | ILS Z RWY 15 | KP00R | pág. 1 | IAC ILS Z RWY 15 | seq 30 | CF | RWY15
+SBKP | Viracopos | IAC | RNP W RWY 33 (AR) | KP03Z | pág. 1 | IAC RNP W RWY 33 (AR) | seq 30 | TF | RWY33
+SBKP | Viracopos | IAC | RNP X RWY 33 | KP03Y | pág. 1 | IAC RNP X RWY 33 | seq 40 | TF | RWY33
+SBKP | Viracopos | IAC | RNP Y RWY 15 (AR) | KP01R | pág. 1 | IAC RNP Y RWY 15 (AR) | seq 40 | TF | RWY15
+SBKP | Viracopos | IAC | RNP Z RWY 15 | (KP03V) | pág. 1 | IAC RNP Z RWY 15 | seq 40 | TF | RWY15
+SBLE | Horácio de Mattos | IAC | RNP RWY 14 | LE00A | pág. 1 | IAC RNP RWY 14 | seq 50 | TF | RWY14
+SBLE | Horácio de Mattos | IAC | RNP RWY 32 | LE00B | pág. 1 | IAC RNP RWY 32 | seq 30 | TF | RWY32
+SBLO | Governador José Richa | IAC | ILS Z RWY 31 | LO00Q | pág. 1 | IAC ILS Z RWY 31 | seq 30 | CF | RWY31
+SBLO | Governador José Richa | IAC | RNP Y RWY 13 (AR) | LO00A | pág. 1 | IAC RNP Y RWY 13 (AR) | seq 40 | TF | RWY13
+SBLO | Governador José Richa | IAC | RNP Y RWY 31 (AR) | LO00B | pág. 1 | IAC RNP Y RWY 31 (AR) | seq 30 | TF | RWY31
+SBLO | Governador José Richa | IAC | RNP Z RWY 13 | LO00I | pág. 1 | IAC RNP Z RWY 13 | seq 40 | TF | RWY13
+SBLO | Governador José Richa | IAC | RNP Z RWY 31 | LO00J | pág. 1 | IAC RNP Z RWY 31 | seq 40 | TF | RWY31
+SBLS | Lagoa Santa | IAC | RNP RWY 31 | LS00M | pág. 1 | IAC RNP RWY 31 | seq 40 | TF | RWY31
+SBLS | Lagoa Santa | IAC | RNP Z RWY 13 | LS00K | pág. 1 | IAC RNP Z RWY 13 | seq 40 | TF | RWY16
+SBMA | João Correa da Rocha | IAC | RNP RWY 07 | MA00E | pág. 1 | IAC RNP RWY07 | seq 30 | TF | RWY07
+SBMA | João Correa da Rocha | IAC | RNP RWY 25 | MA00F | pág. 1 | IAC RNP RWY 25 | seq 30 | TF | RWY25
+SBME | Macaé/Rio de Janeiro - Joaquim de Azevedo Mancebo | IAC | RNP RWY 05 | ME00Q | pág. 1 | IAC RNP RWY 05 | seq 30 | TF | RWY05
+SBME | Macaé/Rio de Janeiro - Joaquim de Azevedo Mancebo | IAC | RNP RWY 23 | ME00R | pág. 1 | IAC RNP RWY 23 | seq 40 | TF | RWY23
+SBME | Macaé/Rio de Janeiro - Joaquim de Azevedo Mancebo | IAC | RNP W RWY 06 | ME00J | pág. 1 | RNP W RWY 06 | seq 40 | TF | RWY06
+SBME | Macaé/Rio de Janeiro - Joaquim de Azevedo Mancebo | IAC | RNP X RWY 24 | ME00K | pág. 1 | IAC RNP X RWY 24 | seq 40 | TF | RWY24
+SBME | Macaé/Rio de Janeiro - Joaquim de Azevedo Mancebo | IAC | RNP Y RWY 24 | ME00V | pág. 1 | IAC RNP Y RWY 24 | seq 50 | TF | RWY24
+SBMG | Silvio Name Junior | IAC | ILS W RWY 10 | MG00S | pág. 1 | IAC ILS W RWY10 | seq 30 | CF | RWY10
+SBMG | Silvio Name Junior | IAC | RNP X RWY 10 (AR) | MG00C | pág. 1 | IAC RNP X RWY 10 (AR) | seq 40 | TF | RWY10
+SBMG | Silvio Name Junior | IAC | RNP X RWY 28 (AR) | MG00D | pág. 1 | IAC RNP X RWY 28 (AR) | seq 50 | TF | RWY28
+SBMG | Silvio Name Junior | IAC | RNP Y RWY 10 (AR) | MG00A | pág. 1 | IAC RNP Y RWY 10 (AR) | seq 40 | TF | RWY10
+SBMG | Silvio Name Junior | IAC | RNP Y RWY 28 (AR) | MG00B | pág. 1 | IAC RNP Y RWY 28 (AR) | seq 30 | TF | RWY28
+SBMG | Silvio Name Junior | IAC | RNP Z RWY 10 | MG00H | pág. 1 | IAC RNP Z RWY 10 | seq 40 | TF | RWY10
+SBMG | Silvio Name Junior | IAC | RNP Z RWY 28 | MG00l | pág. 1 | IAC RNP Z RWY 28 | seq 40 | TF | RWY28
+SBMK | Mario Ribeiro | IAC | RNP RWY 12 | MK00E | pág. 1 | IAC RNP RWY 12 | seq 50 | TF | RWY12
+SBMK | Mario Ribeiro | IAC | RNP RWY 30 | MK00F | pág. 1 | IAC RNP RWY 30 | seq 40 | TF | RWY30
+SBMN | Campo Ponta Pelada | IAC | ILS W OR LOC W RWY 09 | MN02E | pág. 1 | IAC ILS W or LOC W RWY 09 | seq 40 | CF | RWY09
+SBMN | Campo Ponta Pelada | IAC | ILS Y RWY 09 | MN01N | pág. 1 | IAC ILS Y RWY 09 | seq 30 | CF | RWY09
+SBMN | Campo Ponta Pelada | IAC | RNP RWY 09 | MN00K | pág. 1 | IAC RNP RWY 09 | seq 40 | TF | RWY09
+SBMN | Campo Ponta Pelada | IAC | RNP RWY 27 | MN00L | pág. 1 | IAC RNP RWY 27 | seq 40 | TF | RWY27
+SBMO | Zumbi dos Palmares | IAC |  ILS Y RWY 12 | MO00O | pág. 1 | IAC ILS Y RWY 12 | seq 30 | CF | RWY12
+SBMO | Zumbi dos Palmares | IAC |  RNP RWY 30 | MO00L | pág. 1 | IAC RNP RWY 30 | seq 30 | TF | RWY30
+SBMO | Zumbi dos Palmares | IAC | ILS Z OR LOC Z RWY 12 | MO00H | pág. 1 | IAC ILS Z or LOC Z RWY 12 | seq 40 | CF | RWY12
+SBMO | Zumbi dos Palmares | IAC | RNP RWY 12 | MO00K | pág. 1 | IAC RNP RWY12 | seq 40 | TF | RWY12
+SBMQ | Alberto Alcolumbre | IAC | RNP RWY 08 | MQ00H | pág. 1 | IAC RNP RWY 08 | seq 40 | TF | RWY08
+SBMQ | Alberto Alcolumbre | IAC | RNP RWY 26 | MQ00l | pág. 1 | IAC RNP RWY 26 | seq 40 | TF | RWY26
+SBMS | Dix-Sept Rosado | IAC | RNP RWY 05 | MS00F | pág. 1 | IAC RNP RWY 05 | seq 30 | TF | RWY05
+SBMS | Dix-Sept Rosado | IAC | RNP RWY 23 | MS00G | pág. 1 | IAC RNP RWY 23 | seq 30 | TF | RWY23
+SBNF | Ministro Victor Konder | IAC | RNP V RWY 08 (AR) | NF00C | pág. 1 | IAC RNP V RWY 08 (AR) | seq 40 | TF | RWY08
+SBNF | Ministro Victor Konder | IAC | RNP V RWY 26 (AR) | NF00D | pág. 1 | IAC RNP V RWY 26 (AR) | seq 40 | TF | RWY26
+SBNF | Ministro Victor Konder | IAC | RNP W RWY 08 (AR) | NF00A | pág. 1 | IAC RNP W RWY 08 (AR) | seq 40 | TF | RWY08
+SBNF | Ministro Victor Konder | IAC | RNP W RWY 26 (AR) | NF00B | pág. 1 | IAC RNP W (AR) RWY 26 | seq 40 | TF | RWY26
+SBNF | Ministro Victor Konder | IAC | RNP Z RWY 08 | NF00I | pág. 1 | IAC RNP Z RWY 08 | seq 50 | TF | RWY08
+SBNF | Ministro Victor Konder | IAC | RNP Z RWY 26 | NF00J | pág. 1 | IAC RNP Z RWY 26 | seq 30 | TF | RWY26
+SBNM | Santo Angelo | IAC | RNP RWY 12 | NM00D | pág. 1 | IAC RNP RWY 12 | seq 40 | TF | RWY12
+SBNM | Santo Angelo | IAC | RNP RWY 30 | NM00E | pág. 1 | IAC RNP RWY 30 | seq 40 | TF | RWY30
+SBNT | Campo Augusto Severo | IAC | RNP RWY 12 | NT00P | pág. 1 | IAC RNP RWY 12 | seq 30 | TF | RWY12
+SBNT | Campo Augusto Severo | IAC | RNP RWY 16R | NT00R | pág. 1 | IAC RNP RWY 16R | seq 30 | TF | RW16R
+SBNT | Campo Augusto Severo | IAC | RNP RWY 30 | NT00S | pág. 1 | IAC RNP RWY 30 | seq 30 | TF | RWY30
+SBNT | Campo Augusto Severo | IAC | RNP RWY 34L | NT00T | pág. 1 | IAC RNP RWY 34L | seq 30 | TF | RW34L
+SBNT | Campo Augusto Severo | IAC | RNP RWY 34R | NT00U | pág. 1 | IAC RNP RWY 34R | seq 30 | TF | RW34R
+SBPA | Salgado Filho | IAC | ILS Y OR LOC Y RWY 11 | PA03H | pág. 1 | IAC ILS Y or LOC Y RWY 11 | seq 40 | CF | RWY11
+SBPA | Salgado Filho | IAC | ILS Z CAT I OR CAT II RWY 11 | PA03G | pág. 1 | IAC ILS Z CAT I or CAT II RWY 11 | seq 30 | CF | RWY11
+SBPA | Salgado Filho | IAC | RNP Y RWY 29 | PA01J | pág. 1 | IAC RNP Y RWY 29 | seq 40 | TF | RWY29
+SBPA | Salgado Filho | IAC | RNP Z RWY 11 | PA01W | pág. 1 | IAC RNP Z RWY 11 | seq 40 | CF | RWY11
+SBPA | Salgado Filho | IAC | VOR Y RWY 29 | PA01G | pág. 1 | IAC VOR Y RWY 29 | seq 40 | CF | RWY29
+SBPA | Salgado Filho | IAC | VOR Z RWY 11 | PA01F | pág. 1 | IAC VOR Z RWY 11 | seq 40 | CF | RWY11
+SBPB | Prefeito Doutor João Silva Filho | IAC | RNP RWY 10 | PB00F | pág. 1 | IAC RNP RWY 10 | seq 30 | TF | RWY10
+SBPB | Prefeito Doutor João Silva Filho | IAC | RNP RWY 28 | PB00G | pág. 1 | IAC RNP RWY 28 | seq 30 | TF | RWY28
+SBPF | Lauro Kurtz | IAC | RNP RWY 09 | PF00G | pág. 1 | IAC RNP RWY 09 | seq 40 | TF | RWY09
+SBPF | Lauro Kurtz | IAC | RNP RWY 27 | PF00F | pág. 1 | IAC RNP RWY 27 | seq 40 | TF | RWY27
+SBPG | Comandante Antônio Amilton Beraldo | IAC | RNP RWY 08 | PG00A | pág. 1 | IAC RNP RWY 08 | seq 50 | TF | RWY08
+SBPG | Comandante Antônio Amilton Beraldo | IAC | RNP RWY 26 | PG00B | pág. 1 | IAC RNP RWY 26 | seq 50 | TF | RWY26
+SBPJ | Brigadeiro Lysias Rodrigues | IAC | RNP Y RWY 32 | PJ00H | pág. 1 | IAC RNP Y RWY 32 | seq 40 | TF | RWY32
+SBPJ | Brigadeiro Lysias Rodrigues | IAC | RNP Z RWY 14 | PJ00G | pág. 1 | IAC RNP Z RWY 14 | seq 30 | TF | RWY14
+SBPK | João Simões Lopes Neto | IAC | RNP W RWY 07 | PK00J | pág. 1 | IAC RNP W RWY 07 | seq 40 | TF | RWY07
+SBPK | João Simões Lopes Neto | IAC | RNP Z RWY 25 | PK00K | pág. 1 | IAC RNP Z RWY 25 | seq 30 | CF | RWY25
+SBPL | Senador Nilo Coelho | IAC | RNP RWY 13 | PL00N | pág. 1 | IAC RNP RWY 13 | seq 40 | TF | RWY13
+SBPL | Senador Nilo Coelho | IAC | RNP RWY 31 | PL00O | pág. 1 | IAC RNP RWY 31 | seq 40 | TF | RWY31
+SBPO | Regional de Pato Branco - Professor Juvenal Loureiro Cardoso | IAC | RNP RWY 07 | PO00A | pág. 1 | IAC RNP RWY 07 | seq 30 | TF | RWY07
+SBPO | Regional de Pato Branco - Professor Juvenal Loureiro Cardoso | IAC | RNP RWY 25 | PO00B | pág. 1 | IAC RNP RWY 25 | seq 30 | TF | RWY25
+SBPP | Ponta Porã | IAC | RNP RWY 04 | PP00H | pág. 1 | IAC RNP RWY 04 | seq 30 | TF | RWY04
+SBPP | Ponta Porã | IAC | RNP RWY 22 | PP00I | pág. 1 | IAC RNP RWY 22 | seq 40 | TF | RWY22
+SBPS | Porto Seguro | IAC | RNP Y RWY 28 | PS00H | pág. 1 | IAC RNP Y RWY 28 | seq 30 | TF | RWY28
+SBPS | Porto Seguro | IAC | RNP Z RWY 10 | PS00G | pág. 1 | IAC RNP Z RWY 10 | seq 40 | TF | RWY10
+SBPV | Governador Jorge Teixeira de Oliveira | IAC |  RNP Z RWY 01 | PV00N | pág. 1 | IAC RNP Z RWY 01 | seq 40 | TF | RWY01
+SBPV | Governador Jorge Teixeira de Oliveira | IAC | ILS V RWY 19 | PV00H | pág. 1 | IAC ILS V RWY 19 | seq 30 | CF | RWY19
+SBPV | Governador Jorge Teixeira de Oliveira | IAC | ILS W OR LOC W RWY 19 | PV00G | pág. 1 | IAC ILS W or LOC W RWY 19 | seq 40 | CF | RWY19
+SBPV | Governador Jorge Teixeira de Oliveira | IAC | RNP Z RWY 19 | PV00O | pág. 1 | IAC RNP Z RWY 19 | seq 40 | TF | RWY19
+SBRB | Plácido de Castro | IAC | ILS V RWY 07 | RB00K | pág. 1 | IAC ILS V RWY 07 | seq 30 | CF | RWY07
+SBRB | Plácido de Castro | IAC | ILS Y OR LOC Y RWY 07 | RB00L | pág. 1 | IAC ILS Y or LOC Y RWY 07 | seq 40 | CF | RWY06
+SBRB | Plácido de Castro | IAC | RNP RWY 07 | RB00l | pág. 1 | IAC RNP RWY 07 | seq 40 | TF | RWY07
+SBRB | Plácido de Castro | IAC | RNP RWY 25 | RB00J | pág. 1 | IAC RNP RWY 25 | seq 40 | TF | RWY25
+SBRB | Plácido de Castro | IAC | VOR Y RWY 07 | RB00N | pág. 1 | IAC VOR Y RWY 07 | seq 40 | CF | RWY07
+SBRD | Rondonópolis - Maestro Marinho Franco | IAC | RNP Y RWY 02 | RD00A | pág. 1 | IAC RNP Y RWY 02 | seq 40 | TF | RWY02
+SBRD | Rondonópolis - Maestro Marinho Franco | IAC | RNP Z RWY 20 | RD00B | pág. 1 | IAC RNP Z RWY 20 | seq 40 | TF | RWY20
+SBRF | Guararapes - Gilberto Freyre | IAC | ILS W RWY 18 | RF01L | pág. 1 | IAC ILS W RWY 18 | seq 30 | CF | RWY18
+SBRF | Guararapes - Gilberto Freyre | IAC | ILS Z OR LOC Z RWY 18 | RF01M | pág. 1 | IAC ILS Z or LOC Z RWY 18 | seq 30 | CF | RWY18
+SBRF | Guararapes - Gilberto Freyre | IAC | RNP RWY 18 | RF00Y | pág. 1 | IAC RNP RWY 18 | seq 30 | TF | RWY18
+SBRF | Guararapes - Gilberto Freyre | IAC | RNP RWY 36 | RF00X | pág. 1 | IAC RNP RWY 36 | seq 30 | TF | RWY36
+SBRF | Guararapes - Gilberto Freyre | IAC | RNP Y RWY 18 (AR) | RF01K | pág. 1 | IAC RNP Y RWY 18 (AR) | seq 30 | TF | RWY18
+SBRF | Guararapes - Gilberto Freyre | IAC | RNP Y RWY 18 (AR) | RF01K | pág. 2 | IAC RNP Y RWY 18 (AR) | seq 30 | TF | RWY18
+SBRF | Guararapes - Gilberto Freyre | IAC | RNP Y RWY 18 (AR) | RF01K | pág. 3 | IAC RNP Y RWY 18 (AR) | seq 30 | TF | RWY18
+SBRJ | Santos Dumont | IAC | RNP T RWY 02R (AR) | RJ02C | pág. 1 | IAC RNP T RWY 02R (AR) | seq 70 | TF | RW02R
+SBRJ | Santos Dumont | IAC | RNP U RWY 20L (AR) | RJ01H | pág. 1 | IAC RNP U RWY 20L (AR) | seq 50 | TF | RW20L
+SBRJ | Santos Dumont | IAC | RNP V RWY 20L (AR) | RJ01G | pág. 1 | IAC RNP V RWY 20L (AR) | seq 70 | TF | RW20L
+SBRJ | Santos Dumont | IAC | RNP W RWY 02R (AR) | RJ01E | pág. 1 | IAC RNP W RWY 02R (AR) | seq 60 | TF | RW02R
+SBRJ | Santos Dumont | IAC | RNP X RWY 02R (AR) | RJ01F | pág. 1 | IAC RNP X RWY 02R (AR) | seq 70 | TF | RW02R
+SBRJ | Santos Dumont | IAC | RNP Y RWY 20L (AR) | RJ03D | pág. 1 | IAC RNP Y RWY 20L (AR) | seq 50 | TF | RW20L
+SBRJ | Santos Dumont | STAR | RNAV MAKTI 1B SINAG 1B RWY 20L/20R  | RJ02R | pág. 1 | STAR RNAV SINAG 1B RWY 20L/20R | seq 10 | IF | ILPED
+SBRJ | Santos Dumont | STAR | RNAV MAKTI 2A - SINAG 1A RWY 02L/02R  | RJ02S | pág. 1 | STAR RNAV SINAG 1A RWY 02L/02R | seq 10 | IF | ILPED
+SBRP | Leite Lopes | IAC | RNP RWY 18 | RP00I | pág. 1 | IAC RNP RWY 18 | seq 40 | TF | RWY18
+SBRP | Leite Lopes | IAC | RNP RWY 36 | RP00J | pág. 1 | IAC RNP RWY 36 | seq 40 | TF | RWY36
+SBSC | Campo Nero Moura | IAC | RNP Y RWY 05 | SC00L | pág. 1 | IAC RNP Y RWY 05 | seq 30 | TF | RWY05
+SBSC | Campo Nero Moura | IAC | RNP Z RWY 23 | SC00M | pág. 1 | IAC RNP Z RWY 23 | seq 30 | TF | RWY23
+SBSC | Campo Nero Moura | IAC | VOR T RWY 23 | SC01Q | pág. 1 | IAC VOR T RWY 23 | seq 30 | CF | RWY23
+SBSC | Campo Nero Moura | IAC | VOR Z RWY 05 | SC00J | pág. 1 | IAC VOR Z RWY 05 | seq 20 | CF | RWY05
+SBSG | São Gonçalo do Amarante - Governador Aluizio Alves | IAC | ILS Y RWY 12 | SG00J | pág. 1 | IAC ILS Y RWY 12 | seq 30 | CF | RWY12
+SBSG | São Gonçalo do Amarante - Governador Aluizio Alves | IAC | ILS Z OR LOC Z RWY 12 | SG00I | pág. 1 | IAC ILS Z or LOC Z RWY 12 | seq 30 | CF | RWY12
+SBSG | São Gonçalo do Amarante - Governador Aluizio Alves | IAC | RNP RWY 30 | SG00E | pág. 1 | IAC RNP RWY 30 | seq 30 | TF | RWY30
+SBSG | São Gonçalo do Amarante - Governador Aluizio Alves | IAC | RNP Y RWY 12 | SG00D | pág. 1 | IAC RNP Y RWY 12 | seq 30 | TF | RWY12
+SBSG | São Gonçalo do Amarante - Governador Aluizio Alves | IAC | RNP Z RWY 12 | SG00X | pág. 1 | IAC RNP Z RWY 12 | seq 30 | TF | RWY12
+SBSJ | Professor Urbano Ernesto Stumpf | IAC | ILS T RWY 16 | SJ00N | pág. 1 | IAC ILS T RWY16 | seq 30 | CF | RWY16
+SBSJ | Professor Urbano Ernesto Stumpf | IAC | ILS V OR LOC V RWY 16 | SJ00Q | pág. 1 | IAC ILS V or LOC V RWY 16 | seq 30 | CF | RWY16
+SBSJ | Professor Urbano Ernesto Stumpf | IAC | RNP W RWY 16 | SJ00L | pág. 1 | IAC RNP W RWY 16 | seq 30 | TF | RWY16
+SBSJ | Professor Urbano Ernesto Stumpf | IAC | RNP X RWY 34 | SJ00M | pág. 1 | IAC RNP X RWY 34 | seq 40 | TF | RWY34
+SBSJ | Professor Urbano Ernesto Stumpf | IAC | RNP Z RWY 16 (AR) | SJ01E | pág. 1 | IAC RNP Z RWY 16 (AR) | seq 30 | TF | RWY16
+SBSL | Marechal Cunha Machado | IAC | ILS V RWY 06 | SL00F | pág. 1 | IAC ILS V RWY 06 | seq 30 | CF | RWY06
+SBSL | Marechal Cunha Machado | IAC | RNP Y RWY 24 | SL00P | pág. 1 | IAC RNP Y RWY 24 | seq 30 | TF | RWY24
+SBSL | Marechal Cunha Machado | IAC | RNP Z RWY 06 | SL00O | pág. 1 | IAC RNP Z RWY 06 | seq 30 | TF | RWY06
+SBSL | Marechal Cunha Machado | SID | RNAV GERKO 1A RWY 24 | SL00D | pág. 1 | SID RNAV GERKO 1A RWY 24 | seq 20 | TF | TEGEP
+SBSM | Santa Maria | IAC | ILS X RWY 11 | SM00G | pág. 1 | IAC ILS X RWY 11 | seq 30 | CF | RWY11
+SBSM | Santa Maria | IAC | RNP RWY 11 | SM00U | pág. 1 | IAC RNP RWY 11 | seq 50 | TF | RWY11
+SBSM | Santa Maria | IAC | RNP RWY 29 | SM00T | pág. 1 | IAC RNP RWY 29 | seq 50 | TF | RWY29
+SBSN | Maestro Wilson Fonseca | IAC | ILS Y RWY 10 | SN00U | pág. 1 | IAC ILS Y RWY 10 | seq 30 | CF | RWY10
+SBSO | Regional de Sorriso - Adolino Bedin | IAC | RNP RWY 05 | SO00A | pág. 1 | IAC RNP RWY 05 | seq 30 | TF | RWY05
+SBSO | Regional de Sorriso - Adolino Bedin | IAC | RNP RWY 23 | SO00B | pág. 1 | IAC RNP RWY 23 | seq 30 | TF | RWY23
+SBSP | Congonhas - Deputado Freitas Nobre | IAC | ILS R OR LOC R RWY 35L | SP02S | pág. 1 | IAC ILS R or LOC R RWY 35L | seq 40 | CF | RW35L
+SBSP | Congonhas - Deputado Freitas Nobre | IAC | ILS V RWY 35L | SP00Q | pág. 1 | IAC ILS V RWY 35L | seq 30 | CF | RW35L
+SBSP | Congonhas - Deputado Freitas Nobre | IAC | ILS X RWY 17R | SP00P | pág. 1 | IAC ILS X RWY 17R | seq 30 | CF | RW17R
+SBSP | Congonhas - Deputado Freitas Nobre | IAC | ILS Y OR LOC Y RWY 17R | SP00R | pág. 1 | IAC ILS Y or LOC Y RWY 17R | seq 40 | CF | RW17R
+SBSP | Congonhas - Deputado Freitas Nobre | IAC | RNP S RWY 35R | SP02D | pág. 1 | IAC RNP S RWY 35R | seq 40 | TF | RW35R
+SBSP | Congonhas - Deputado Freitas Nobre | IAC | RNP T RWY 17L | SP02C | pág. 1 | IAC RNP T RWY 17L | seq 40 | TF | RW17L
+SBSP | Congonhas - Deputado Freitas Nobre | IAC | RNP X RWY 17R (AR) | SP02Q | pág. 1 | IAC RNP X RWY 17R (AR) | seq 40 | TF | RW17R
+SBSP | Congonhas - Deputado Freitas Nobre | IAC | RNP X RWY 35L (AR) | SP02R | pág. 1 | IAC RNP X RWY 35L (AR) | seq 40 | TF | RW35L
+SBSP | Congonhas - Deputado Freitas Nobre | IAC | RNP Y RWY 17R | SP02O | pág. 1 | IAC RNP Y RWY 17R | seq 50 | TF | RW17R
+SBSP | Congonhas - Deputado Freitas Nobre | IAC | RNP Z RWY 35L | SP02P | pág. 1 | IAC RNP Z RWY 35L | seq 40 | TF | RW35L
+SBSP | Congonhas - Deputado Freitas Nobre | STAR | RNAV ANISE 1A - IBDAL 2A RWY 35R/35L | SP02N | pág. 1 | STAR RNAV ANISE 1A - IBDAL 2A RWY 35R/35L | seq 20 | TF | SP091
+SBSP | Congonhas - Deputado Freitas Nobre | STAR | RNAV ANISE 1A - IBDAL 2A RWY 35R/35L | SP02N | pág. 1 | STAR RNAV ANISE 1A - IBDAL 2A RWY 35R/35L | seq 30 | TF | SP033
+SBSP | Congonhas - Deputado Freitas Nobre | STAR | RNAV ANISE 1A - IBDAL 2A RWY 35R/35L | SP02N | pág. 1 | STAR RNAV ANISE 1A - IBDAL 2A RWY 35R/35L | seq 30 | TF | SP111
+SBSP | Congonhas - Deputado Freitas Nobre | STAR | RNAV OGTAL 2A RWY 17R/17L | SP02M | pág. 1 | STAR RNAV OGTAL 2A RWY 17R/17L | seq 20 | TF | SP091
+SBSP | Congonhas - Deputado Freitas Nobre | STAR | RNAV OGTAL 2A RWY 17R/17L | SP02M | pág. 1 | STAR RNAV OGTAL 2A RWY 17R/17L | seq 20 | TF | SP099
+SBSP | Congonhas - Deputado Freitas Nobre | STAR | RNAV OGTAL 2A RWY 17R/17L | SP02M | pág. 1 | STAR RNAV OGTAL 2A RWY 17R/17L | seq 30 | TF | SP033
+SBSP | Congonhas - Deputado Freitas Nobre | STAR | RNAV OGTAL 2A RWY 17R/17L | SP02M | pág. 1 | STAR RNAV OGTAL 2A RWY 17R/17L | seq 30 | TF | SP101
+SBSP | Congonhas - Deputado Freitas Nobre | STAR | RNAV OGTAL 2A RWY 17R/17L | SP02M | pág. 1 | STAR RNAV OGTAL 2A RWY 17R/17L | seq 30 | TF | SP111
+SBSP | Congonhas - Deputado Freitas Nobre | STAR | RNAV OGTAL 2A RWY 17R/17L | SP02M | pág. 1 | STAR RNAV OGTAL 2A RWY 17R/17L | seq 40 | TF | SP032
+SBSP | Congonhas - Deputado Freitas Nobre | STAR | RNAV ORESU 1A RWY 17R/17L | SP01Y | pág. 1 | STAR RNAV ORESU 1A RWY 17L/17R | seq 50 | TF | SP031
+SBSP | Congonhas - Deputado Freitas Nobre | STAR | RNAV ORESU 1B RWY 35R/35L | SP01Z | pág. 1 | STAR RNAV ORESU 1B RWY 35R/35L | seq 50 | TF | SP031
+SBSR | Professor Eribelto Manoel Reino | IAC | RNP RWY 07 | SR00G | pág. 1 | IAC RNP RWY 07 | seq 40 | TF | RWY07
+SBSR | Professor Eribelto Manoel Reino | IAC | RNP RWY 25 | SR00F | pág. 1 | IAC RNP RWY 25 | seq 40 | TF | RWY25
+SBSV | Deputado Luís Eduardo Magalhães | IAC | ILS X RWY 28 | SV03I | pág. 1 | IAC ILS X RWY 28 | seq 30 | CF | RWY28
+SBSV | Deputado Luís Eduardo Magalhães | IAC | ILS Y OR LOC Y RWY 10 | SV00T | pág. 1 | IAC ILS Y or LOC Y RWY 10 | seq 40 | CF | RWY10
+SBSV | Deputado Luís Eduardo Magalhães | IAC | ILS Y OR LOC Y RWY 28 | SV00V | pág. 1 | IAC ILS Y or LOC Y RWY 28 | seq 30 | CF | RWY28
+SBSV | Deputado Luís Eduardo Magalhães | IAC | ILS Z RWY 10 | SV00S | pág. 1 | IAC ILS Z RWY 10 | seq 30 | CF | RWY10
+SBSV | Deputado Luís Eduardo Magalhães | IAC | RNP RWY 10 | SV00Z | pág. 1 | IAC RNP RWY 10 | seq 40 | TF | RWY10
+SBSV | Deputado Luís Eduardo Magalhães | IAC | RNP RWY 28 | SV01A | pág. 1 | IAC RNP RWY 28 | seq 30 | TF | RWY28
+SBSV | Deputado Luís Eduardo Magalhães | IAC | RNP Z RWY 17 | SV03P | pág. 1 | IAC RNP Z RWY 17 | seq 30 | TF | RWY17
+SBTA | Base de Aviação de Taubaté | IAC | RNP RWY 08 | TA00K | pág. 1 | IAC RNP RWY 08 | seq 40 | TF | RWY08
+SBTA | Base de Aviação de Taubaté | IAC | RNP RWY 26 | TA00L | pág. 1 | IAC RNP RWY 26 | seq 40 | TF | RWY26
+SBTA | Base de Aviação de Taubaté | IAC | RNP Z RWY 26 | TA00O | pág. 1 | IAC RNP Z RWY 26 | seq 30 | TF | RWY26
+SBTB | Trombetas | IAC | RNP RWY 09 | TB00G | pág. 1 | IAC RNP RWY 09 | seq 30 | TF | RWY09
+SBTB | Trombetas | IAC | RNP RWY 27 | TB00H | pág. 1 | IAC RNP RWY 27 | seq 30 | TF | RWY27
+SBTC | Comandatuba | IAC | RNP Y RWY 20 | TC00F | pág. 1 | IAC RNP Y RWY 20 | seq 40 | TF | RWY20
+SBTC | Comandatuba | IAC | RNP Z RWY 02 | TC00E | pág. 1 | IAC RNP Z RWY 02 | seq 40 | TF | RWY02
+SBTD | Luis Dal Canalle Filho | IAC | RNP RWY 02 | TD00D | pág. 1 | IAC RNP RWY 02 | seq 40 | TF | RWY02
+SBTD | Luis Dal Canalle Filho | IAC | RNP RWY 20 | TD00E | pág. 1 | IAC RNP RWY 20 | seq 40 | TF | RWY20
+SBTE | Senador Petrônio Portella | IAC | RNP RWY 02 | TE00K | pág. 1 | IAC RNP RWY 02 | seq 30 | TF | RWY02
+SBTE | Senador Petrônio Portella | IAC | RNP RWY 20 | TE00H | pág. 1 | IAC RNP RWY 20 | seq 30 | TF | RWY20
+SBTF | Prefeito Orlando Marinho | IAC | RNP Y RWY 33 | TF00I | pág. 1 | IAC RNP Y RWY 33 | seq 40 | TF | RWY33
+SBTF | Prefeito Orlando Marinho | IAC | RNP Z RWY 15 | TF00H | pág. 1 | IAC RNP Z RWY 15 | seq 40 | TF | RWY15
+SBTG | Três Lagoas | IAC | RNP RWY 07 | TG00A | pág. 1 | IAC RNP RWY 07 | seq 30 | TF | RWY07
+SBTG | Três Lagoas | IAC | RNP RWY 25 | TG00B | pág. 1 | IAC RNP RWY 25 | seq 30 | TF | RWY25
+SBTK | Tarauacá | IAC | RNP RWY 15 | TK00A | pág. 1 | IAC RNP RWY 15 | seq 30 | TF | RWY15
+SBTK | Tarauacá | IAC | RNP RWY 33 | TK00B | pág. 1 | IAC RNP RWY 33 | seq 30 | TF | RWY33
+SBTS | Tirios | IAC | RNP RWY 28 | TS00F | pág. 1 | IAC RNP RWY 28 | seq 50 | TF | RWY28
+SBTT | Tabatinga | IAC | RNP Y RWY 12 | TT00O | pág. 1 | IAC RNP Y RWY 12 | seq 40 | TF | RWY12
+SBTT | Tabatinga | IAC | RNP Z RWY 30 | TT00N | pág. 1 | IAC RNP Z RWY 30 | seq 40 | TF | RWY30
+SBTU | Tucuruí | IAC | RNP RWY 02 | TU00K | pág. 1 | IAC RNP RWY 02 | seq 30 | TF | RWY02
+SBTU | Tucuruí | IAC | RNP RWY 20 | TU00L | pág. 1 | IAC RNP RWY 20 | seq 30 | TF | RWY20
+SBUA | São Gabriel da Cachoeira | IAC | RNP RWY 05 | UA00L | pág. 1 | IAC RNP RWY 05 | seq 40 | TF | RWY05
+SBUA | São Gabriel da Cachoeira | IAC | RNP RWY 23 | UA00K | pág. 1 | IAC RNP RWY 23 | seq 40 | TF | RWY23
+SBUF | Paulo Afonso | IAC | RNP RWY 14 | UF00E | pág. 1 | IAC RNP RWY 14 | seq 30 | TF | RWY14
+SBUF | Paulo Afonso | IAC | RNP RWY 32 | UF00F | pág. 1 | IAC RNP RWY 32 | seq 30 | TF | RWY32
+SBUG | Rubem Berta | IAC | RNP RWY 10 | UG00K | pág. 1 | IAC RNP RWY 10 | seq 40 | TF | RWY10
+SBUG | Rubem Berta | IAC | RNP X RWY 28 | UG00I | pág. 1 | IAC RNP X RWY 28 | seq 30 | TF | RWY28
+SBUL | Tenente Coronel Aviador César Bombonato | IAC | ILS Z RWY 04 | UL00C | pág. 1 | IAC ILS Z RWY 04 | seq 30 | CF | RWY04
+SBUL | Tenente Coronel Aviador César Bombonato | IAC | RNP RWY 04 | UL00N | pág. 1 | IAC RNP RWY 04 | seq 30 | TF | RWY04
+SBUL | Tenente Coronel Aviador César Bombonato | IAC | RNP RWY 22 | UL00O | pág. 1 | IAC RNP RWY 22 | seq 30 | TF | RWY22
+SBUL | Tenente Coronel Aviador César Bombonato | IAC | VOR RWY 04 | UL00D | pág. 1 | IAC VOR RWY 04 | seq 20 | CF | RWY04
+SBUR | Mario de Almeida Franco | IAC | RNP RWY 17 | UR00F | pág. 1 | IAC RNP RWY 17 | seq 40 | TF | RWY17
+SBUR | Mario de Almeida Franco | IAC | RNP RWY 35 | UR00G | pág. 1 | IAC RNP RWY 35 | seq 40 | TF | RWY35
+SBUY | Urucu | IAC | RNP RWY 27 | UY00E | pág. 1 | IAC RNP RWY 27 | seq 40 | TF | RWY27
+SBUY | Urucu | IAC | RNP Z RWY 09 | UY00D | pág. 1 | IAC RNP Z RWY 09 | seq 40 | TF | RWY09
+SBVC | Glauber de Andrade Rocha | IAC | RNP RWY 33 | VC00D | pág. 1 | IAC RNP RWY 33 | seq 30 | TF | RWY33
+SBVG | Major Brigadeiro Trompowsky | IAC | RNP RWY 04 | VG00C | pág. 1 | IAC RNP RWY 04 | seq 40 | TF | RWY04
+SBVG | Major Brigadeiro Trompowsky | IAC | RNP RWY 22 | VG00D | pág. 1 | IAC RNP RWY 22 | seq 50 | TF | RWY22
+SBVT | Eurico de Aguiar Salles | IAC | ILS U OR LOC U RWY 24 | VT02A | pág. 1 | IAC ILS U or LOC U RWY 24 | seq 30 | CF | RWY24
+SBVT | Eurico de Aguiar Salles | IAC | ILS W RWY 24 | VT01Z | pág. 1 | IAC ILS W RWY 24 | seq 30 | CF | RWY24
+SBVT | Eurico de Aguiar Salles | IAC | RNP C RWY 20 (VPT) | VT02N | pág. 1 | IAC RNP C RWY 20 (VPT) | seq 30 | RF | VT026
+SBVT | Eurico de Aguiar Salles | IAC | RNP C RWY 20 (VPT) | VT02N | pág. 1 | IAC RNP C RWY 20 (VPT) | seq 40 | TF | RWY20
+SBVT | Eurico de Aguiar Salles | IAC | RNP P RWY 06 | VT02P | pág. 1 | IAC RNP P RWY 06 | seq 30 | TF | RWY06
+SBVT | Eurico de Aguiar Salles | IAC | RNP Q RWY 06 (AR) | VT02O | pág. 1 | IAC RNP Q RWY 06 (AR) | seq 50 | TF | RWY06
+SBVT | Eurico de Aguiar Salles | IAC | RNP R RWY 06 (AR) | VT02H | pág. 1 | IAC RNP R RWY 06 (AR) | seq 50 | TF | RWY06
+SBVT | Eurico de Aguiar Salles | IAC | RNP V RWY 24 | VT00T | pág. 1 | IAC RNP V RWY 24 | seq 30 | TF | RWY24
+SBVT | Eurico de Aguiar Salles | IAC | RNP X RWY 20 (AR) | VT01Y | pág. 1 |  | seq 40 | TF | RWY20
+SBVT | Eurico de Aguiar Salles | IAC | RNP Y RWY 06 | VT00S | pág. 1 | IAC RNP Y RWY 06 | seq 50 | TF | RWY06
+SBVT | Eurico de Aguiar Salles | IAC | RNP Z RWY 02 | VT01J | pág. 1 | IAC RNP Z RWY 02 | seq 40 | TF | RWY02
+SBVT | Eurico de Aguiar Salles | SID | RNAV UKBUN 1A RWY 02 | VT02Q | pág. 1 | SID RNAV UKBUN 1A RWY 02 | seq 10 | IF | DER02
+SBYS | Campo Fontenelle | IAC | ILS W RWY 02C | YS01F | pág. 1 | IAC ILS W RWY 02C | seq 30 | CF | RW02C
+SBYS | Campo Fontenelle | IAC | ILS Y OR LOC Y RWY 02C | YS00F | pág. 1 | IAC ILS Y or LOC Y RWY 02C | seq 20 | CF | RW02C
+SBYS | Campo Fontenelle | IAC | ILS Z OR LOC Z RWY 02C  | YS00G | pág. 1 | IAC ILS Z or LOC Z RWY 02C | seq 20 | CF | RW02C
+SBYS | Campo Fontenelle | IAC | RNP Y RWY 20C | YS00Y | pág. 1 | IAC RNP Y RWY 20C | seq 30 | TF | RW20C
+SBYS | Campo Fontenelle | IAC | RNP Z RWY 02C | YS00X | pág. 1 | IAC RNP Z RWY 02C | seq 30 | TF | RW02C
+SBZM | Presidente Itamar Franco | IAC | RNP RWY 08 | ZM00C | pág. 1 | IAC RNP RWY 08 | seq 60 | TF | RWY08
+SBZM | Presidente Itamar Franco | IAC | RNP RWY 26 | ZM00D | pág. 1 | IAC RNP RWY 26 | seq 30 | TF | RWY26
+SDCO | Sorocaba | IAC | RNP Y RWY 19 | CO00E | pág. 1 | IAC RNP Y RWY 19 | seq 30 | TF | RWY19
+SDCO | Sorocaba | IAC | RNP Z RWY 01 | CO00F | pág. 1 | IAC RNP Z RWY 01 | seq 30 | TF | RWY01
+SDIY | João Durval Carneiro | IAC | RNP RWY 13 | IY00A | pág. 1 | IAC RNP RWY 13 | seq 30 | TF | RWY13
+SDIY | João Durval Carneiro | IAC | RNP RWY 31 | IY00B | pág. 1 | IAC RNP RWY 31 | seq 30 | TF | RWY31
+SDP8 | Marechal Thaumaturgo | IAC | RNP RWY 15 | P800A | pág. 1 |  | seq 30 | TF | RWY15
+SDP8 | Marechal Thaumaturgo | IAC | RNP RWY 33 | P800B | pág. 1 | IAC RNP RWY 33 | seq 30 | TF | RWY33
+SDSC | Mário Pereira Lopes | IAC | RNP Y RWY 20 | SC00A | pág. 1 | IAC RNP Y RWY 20 | seq 30 | TF | RWY20
+SDSC | Mário Pereira Lopes | IAC | RNP Z RWY 02 | SC00B | pág. 1 | IAC RNP Z RWY 02 | seq 30 | TF | RWY02
+SNBR | Barreiras | IAC | RNP RWY 26 | BR00B | pág. 1 | IAC RNP RWY 26 | seq 30 | TF | RWY26
+SNBR | Barreiras | IAC | RNP RWY 8 | BR00A | pág. 1 | IAC RNP RWY 08 | seq 30 | TF | RWY08
+SNCP | Ricardo Sell Wagner - Regional da Serra Catarinense | IAC | RNP RWY 09 | CP00B | pág. 1 | IAC RNP RWY 09 | seq 40 | TF | RWY09
+SNCP | Ricardo Sell Wagner - Regional da Serra Catarinense | IAC | RNP RWY 27 | CP00C | pág. 1 | IAC RNP RWY 27 | seq 40 | TF | RWY27
+SNDV | Brigadeiro Antônio Cabral | IAC | RNP RWY 17 | DV00C | pág. 1 | IAC RNP RWY 17 | seq 40 | TF | RWY17
+SNDV | Brigadeiro Antônio Cabral | IAC | RNP RWY 35 | DV00D | pág. 1 | IAC RNP RWY 35 | seq 40 | TF | RWY35
+SNLN | Municipal de Linhares | IAC | RNP RWY 05 | LN00D | pág. 1 | IAC RNP RWY 05 | seq 30 | TF | RWY05
+SNLN | Municipal de Linhares | IAC | RNP RWY 23 | LN00E | pág. 1 | IAC RNP RWY 23 | seq 30 | TF | RWY23
+SNPD | Patos de Minas | IAC | RNP RWY 09 | PD00A | pág. 1 | IAC RNP RWY 09 | seq 30 | TF | RWY09
+SNPD | Patos de Minas | IAC | RNP RWY 27 | PD00B | pág. 1 | IAC RNP RWY 27 | seq 40 | TF | RWY27
+SNRU | Caruaru | IAC |  RNP RWY 31 | RU00B | pág. 1 | IAC RNP RWY 31 | seq 30 | TF | RWY31
+SNRU | Caruaru | IAC | RNP RWY 13 | RU00A | pág. 1 | IAC RNP RWY 13 | seq 40 | TF | RWY13
+SNTF | Teixeira de Freitas | IAC | RNP RWY 29 | TF00B | pág. 1 | IAC RNP RWY 29 | seq 30 | TF | RWY29
+SNVB | Valença | IAC | RNP RWY 04 | VB00A | pág. 1 | IAC RNP RWY 04 | seq 30 | TF | RWY04
+SNVB | Valença | IAC | RNP RWY 22 | VB00B | pág. 1 | IAC RNP RWY 22 | seq 30 | TF | RWY22
+SNZR | Pedro Rabelo de Souza | IAC | RNP RWY 11 | ZR00B | pág. 1 | IAC RNP RWY 11 | seq 30 | TF | RWY11
+SNZR | Pedro Rabelo de Souza | IAC | RNP RWY 29 | ZR00C | pág. 1 | IAC RNP RWY 29 | seq 30 | TF | RWY29
+SSGG | Aeroporto Regional de Guarapuava - Tancredo Thomás de Faria | IAC | RNP RWY 08 | GG00G | pág. 1 | IAC RNP RWY 08 | seq 30 | TF | RWY08
+SSGG | Aeroporto Regional de Guarapuava - Tancredo Thomás de Faria | IAC | RNP RWY 26 | GG00E | pág. 1 | IAC RNP RWY 26 | seq 40 | TF | RWY26
+SSIM | Forquilhinha-Criciúma | IAC | RNP RWY 09 | IM00B | pág. 1 | IAC RNP RWY 09 | seq 30 | TF | RWY09
+SSIM | Forquilhinha-Criciúma | IAC | RNP RWY 27 | IM00C | pág. 1 | IAC RNP RWY 27 | seq 30 | TF | RWY27
+SSKW | Cacoal | IAC | RNP RWY 17 | KW00A | pág. 1 | IAC RNP RWY 17 | seq 30 | TF | RWY17
+SSKW | Cacoal | IAC | RNP RWY 35 | KW00B | pág. 1 | IAC RNP RWY 35 | seq 30 | TF | RWY35
+SSRA | Santa Rosa do Purus | IAC | RNP RWY 18 | RA00A | pág. 1 | IAC RNP RWY 18 | seq 30 | TF | RWY18
+SSRA | Santa Rosa do Purus | IAC | RNP RWY 36 | RA00B | pág. 1 | IAC RNP RWY 36 | seq 30 | TF | RWY36
+SSUM | Orlando de Carvalho | IAC | RNP Z RWY 04 | UM00D | pág. 1 | IAC RNP Z RWY 04 | seq 30 | TF | RWY04
+SSUM | Orlando de Carvalho | IAC | RNP Z RWY 22 | UM00E | pág. 1 | IAC RNP Z RWY 22 | seq 30 | TF | RWY22
+SSVL | Telêmaco Borba | IAC | RNP RWY 02 | VL00B | pág. 1 | IAC RNP RWY 02 | seq 40 | TF | RWY02
+SSVL | Telêmaco Borba | IAC | RNP RWY 20 | VL00C | pág. 1 | IAC RNP RWY 20 | seq 40 | TF | RWY20
+SWBC | Barcelos | IAC | RNP RWY 09 | BC00A | pág. 1 | IAC RNP RWY 09 | seq 30 | TF | RWY09
+SWBC | Barcelos | IAC | RNP RWY 27 | BC00B | pág. 1 | IAC RNP RWY 27 | seq 30 | TF | RWY27
+SWBV | Auaris | IAC | RNP RWY 31 | BV00B | pág. 1 | IAC RNP RWY 31 | seq 30 | TF | RWY31
+SWEE | Estirão do Equador | IAC | RNP RWY 06 | EE00A | pág. 1 |  | seq 30 | TF | RWY06
+SWEI | Eirunepé | IAC | RNP RWY 16 | EI00A | pág. 1 | IAC RNP RWY 16 | seq 30 | TF | RWY16
+SWEI | Eirunepé | IAC | RNP RWY 34 | EI00B | pág. 1 | IAC RNP RWY 34 | seq 30 | TF | RWY34
+SWGN | Araguaína | IAC | RNP Y RWY 09 | GN00D | pág. 1 | IAC RNP Y RWY 09 | seq 40 | TF | RWY09
+SWGN | Araguaína | IAC | RNP Y RWY 27 | GN00E | pág. 1 | IAC RNP Y RWY 27 | seq 40 | TF | RWY27
+SWII | Ipiranga | IAC | RNP RWY 01 | II00B | pág. 1 | IAC RNP RWY 01 | seq 30 | TF | RWY01
+SWJP | Vila Bittencourt | IAC | RNP RWY 31 | JP00D | pág. 1 | IAC RNP RWY 31 | seq 30 | TF | RWY31
+SWKO | Coari | IAC | RNP RWY 10 | KO00A | pág. 1 | IAC RNP RWY 10 | seq 30 | TF | RWY10
+SWKO | Coari | IAC | RNP RWY 28 | KO00B | pág. 1 | IAC RNP RWY 28 | seq 30 | TF | RWY28
+SWKU | Cucuí | IAC | RNP RWY 35 | KU00B | pág. 1 | IAC RNP RWY 35 | seq 30 | TF | RWY35
+SWLC | General Leite de Castro | IAC | RNP RWY 04 | LC00A | pág. 1 | IAC RNP RWY 04 | seq 30 | TF | RWY04
+SWLC | General Leite de Castro | IAC | RNP RWY 22 | LC00B | pág. 1 | IAC RNP RWY 22 | seq 30 | TF | RWY22
+SWPC | Pari-Cachoeira | IAC | RNP RWY 13 | PC00A | pág. 1 | IAC RNP RWY 13 | seq 30 | TF | RWY13
+SWPC | Pari-Cachoeira | IAC | RNP RWY 31 | PC00B | pág. 1 | IAC RNP RWY 31 | seq 30 | TF | RWY31
+SWPI | Parintins | IAC | RNP RWY 06 | PI00C | pág. 1 | IAC RNP RWY 06 | seq 30 | TF | RWY06
+SWSQ | São Joaquim | IAC | RNP RWY 28 | SQ00B | pág. 1 | IAC RNP RWY 28 | seq 30 | TF | RWY28
+SWUQ | Surucucu | IAC | RNP RWY 30 | UQ00D | pág. 1 | IAC RNP RWY 30 | seq 30 | TF | RWY30
+
+Linhas não reconhecidas: 1 | 1 aeródromos afetados
+SBRF
+SBRF | Guararapes - Gilberto Freyre | SID | RNAV GELUD 2A -PUMPU 1A RWY 36 | RF00I | pág. 1 | SID RNAV PUMPU 1A RWY 36 | extraídas 4 de 6
+
+PDF sem pernas extraídas: 1 | 1 aeródromos afetados
+SBCG
+SBCG | Campo Grande - Ueze Elias Zahran | STAR | RNAV FIGOS 2A - IRIPI 2A - KOXAL 2A - VUROB 2A RWY 06 | CG00K
+
+Título ausente ou divergente: 8 | 6 aeródromos afetados
+SBEG, SBGR, SBME, SBVT, SDP8, SWEE
+SBEG | Eduardo Gomes | IAC |  ILS Y OR LOC Y RWY 11 | EG02P | pág. 1 | ILS Y or LOC Y RWY 11
+SBEG | Eduardo Gomes | IAC | ILS W RWY 11 | EG01Y | pág. 1 | ILS W RWY 11
+SBGR | Guarulhos - Governador André Franco Montoro | IAC | ILS Q CAT II & III RWY 10R | GR03V | pág. 1 | ILS Q CAT II & III RWY 10R
+SBME | Macaé/Rio de Janeiro - Joaquim de Azevedo Mancebo | IAC | RNP W RWY 06 | ME00J | pág. 1 | RNP W RWY 06
+SBVT | Eurico de Aguiar Salles | IAC | RNP X RWY 20 (AR) | VT01Y | pág. 1 | 
+SDP8 | Marechal Thaumaturgo | IAC | RNP RWY 15 | P800A | pág. 1 | 
+SWEE | Estirão do Equador | IAC | RNP RWY 06 | EE00A | pág. 1 | 
+SWEE | Estirão do Equador | IAC | RNP RWY 24 | EE00B | pág. 1 | 
+
+TIPOS DE PERNA
+AF: 245
+CA: 601
+CD: 2
+CF: 1464
+DF: 918
+FC: 83
+FM: 10
+HF: 7
+HM: 676
+IF: 3705
+PI: 3
+RF: 125
+TF: 6137
+VA: 320
+VD: 7
+VI: 63
+VM: 10
+VR: 7
+
+TODOS OS TIPOS AIXM
+AeronauticalGroundLight: 373
+AirTrafficControlService: 464
+AirTrafficManagementService: 27
+AircraftGroundService: 243
+AircraftStand: 1815
+AirportHeliport: 6112
+AirportHotSpot: 21
+AirportSuppliesService: 118
+Airspace: 1868
+AngleIndication: 93
+ApproachLightingSystem: 37
+Apron: 487
+ApronElement: 277
+ArrestingGear: 2
+CheckpointINS: 40
+CheckpointVOR: 18
+DME: 173
+DesignatedPoint: 8228
+DistanceIndication: 99
+FireFightingService: 121
+GeoBorder: 13
+Glidepath: 50
+GroundTrafficControlService: 38
+GuidanceLine: 66
+InformationService: 786
+Localizer: 51
+MarkerBeacon: 11
+NDB: 23
+Navaid: 458
+OrganisationAuthority: 153
+PassengerService: 415
+RadioCommunicationChannel: 1662
+RadioFrequencyArea: 34
+Route: 264
+RouteSegment: 3979
+Runway: 6152
+RunwayCentrelinePoint: 2249
+RunwayDirection: 4626
+RunwayDirectionLightSystem: 3754
+RunwayProtectArea: 253
+RunwayProtectAreaLightSystem: 5
+SignificantPointInAirspace: 54
+SpecialDate: 10
+StandardLevelColumn: 13
+StandardLevelTable: 4
+TaxiHoldingPosition: 68
+TaxiHoldingPositionLightSystem: 1
+Taxiway: 1156
+TaxiwayElement: 252
+TaxiwayLightSystem: 778
+TouchDownLiftOff: 264
+TouchDownLiftOffLightSystem: 158
+Unit: 593
+VOR: 76
+VisualGlideSlopeIndicator: 367
